@@ -1,3 +1,4 @@
+
 ---
 title: Team
 layout: default
@@ -109,19 +110,41 @@ nav:
 .aim-member-links {
   display: flex;
   justify-content: center;
+  align-items: center;
   flex-wrap: wrap;
-  gap: 15px;
-  margin: 15px 0;
+  gap: 18px;
+  margin: 18px 0 12px;
+}
+
+.aim-member-links:empty {
+  display: none;
 }
 
 .aim-member-links a {
   color: #245b85;
-  font-size: 19px;
+  font-size: 21px;
   text-decoration: none;
+  transition: color 0.2s ease,
+              transform 0.2s ease;
 }
 
 .aim-member-links a:hover {
   color: #0891b2;
+  transform: translateY(-3px);
+}
+
+.aim-member-email {
+  font-size: 12px;
+  color: #64748b;
+  margin: 12px 0;
+  text-align: center;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+
+.aim-member-email i {
+  color: #245b85;
+  margin-right: 5px;
 }
 
 .aim-profile-link {
@@ -130,6 +153,10 @@ nav:
   font-size: 13px;
   color: #1677a8;
   text-decoration: none;
+}
+
+.aim-profile-link:hover {
+  color: #0891b2;
 }
 
 @media (max-width: 850px) {
@@ -181,27 +208,46 @@ measurement, creativity, and human learning.
 {% endcase %}
 
 {% if members.size > 0 %}
+
 <h2 class="aim-team-heading">{{ heading }}</h2>
 
 <div class="{{ grid_class }}">
+
 {% for member in members %}
+
 <div class="aim-member-card">
+
 <a href="{{ member.url | relative_url }}">
+
 {% if member.image and member.image != "" %}
-<img class="aim-member-photo" src="{{ member.image | relative_url }}" alt="{{ member.name | escape }}" loading="lazy">
+
+<img
+  class="aim-member-photo"
+  src="{{ member.image | relative_url }}"
+  alt="{{ member.name | escape }}"
+  loading="lazy"
+>
+
 {% else %}
+
 <div class="aim-member-placeholder">
-<i class="fa-solid fa-user"></i>
+  <i class="fa-solid fa-user"></i>
 </div>
+
 {% endif %}
+
 </a>
 
 <div class="aim-member-info">
+
 <h3 class="aim-member-name">
-<a href="{{ member.url | relative_url }}">{{ member.name }}</a>
+  <a href="{{ member.url | relative_url }}">
+    {{ member.name }}
+  </a>
 </h3>
 
 <p class="aim-member-role">
+
 {% if group == "director" %}
 Principal Investigator &amp; Lab Director
 {% elsif group == "graduate" %}
@@ -209,68 +255,118 @@ Graduate Researcher
 {% else %}
 Research Collaborator
 {% endif %}
+
 </p>
 
 {% unless group == "director" %}
-<p class="aim-member-description">{{ member.description }}</p>
+
+<p class="aim-member-description">
+  {{ member.description }}
+</p>
+
 {% endunless %}
 
 <div class="aim-member-links">
-{% for link in member.links %}
+{%- for link in member.links -%}
+
 {% assign key = link[0] %}
 {% assign destination = link[1] %}
 {% assign icon = "fa-solid fa-link" %}
 {% assign label = key %}
+
 {% if destination and destination != "" %}
 
 {% case key %}
-{% when "home", "website" %}
-{% assign icon = "fa-solid fa-globe" %}
-{% assign label = "Personal website" %}
+
+{% when "home", "website", "home-page" %}
+  {% assign icon = "fa-solid fa-globe" %}
+  {% assign label = "Personal website" %}
+
 {% when "linkedin" %}
-{% assign icon = "fa-brands fa-linkedin" %}
-{% assign label = "LinkedIn" %}
+  {% assign icon = "fa-brands fa-linkedin" %}
+  {% assign label = "LinkedIn" %}
+
 {% when "google-scholar", "scholar" %}
-{% assign icon = "fa-solid fa-graduation-cap" %}
-{% assign label = "Google Scholar" %}
+  {% assign icon = "fa-solid fa-graduation-cap" %}
+  {% assign label = "Google Scholar" %}
+
 {% when "orcid" %}
-{% assign icon = "fa-brands fa-orcid" %}
-{% assign label = "ORCID" %}
+  {% assign icon = "fa-brands fa-orcid" %}
+  {% assign label = "ORCID" %}
+
 {% when "github" %}
-{% assign icon = "fa-brands fa-github" %}
-{% assign label = "GitHub" %}
+  {% assign icon = "fa-brands fa-github" %}
+  {% assign label = "GitHub" %}
+
 {% when "researchgate" %}
-{% assign icon = "fa-brands fa-researchgate" %}
-{% assign label = "ResearchGate" %}
+  {% assign icon = "fa-brands fa-researchgate" %}
+  {% assign label = "ResearchGate" %}
+
 {% when "email" %}
-{% assign icon = "fa-solid fa-envelope" %}
-{% assign label = "Email" %}
-{% unless destination contains "mailto:" %}
-{% assign destination = destination | prepend: "mailto:" %}
-{% endunless %}
+  {% assign icon = "fa-solid fa-envelope" %}
+  {% assign label = "Email" %}
+  {% unless destination contains "mailto:" %}
+    {% assign destination = destination | prepend: "mailto:" %}
+  {% endunless %}
+
 {% when "cv" %}
-{% assign icon = "fa-solid fa-file-pdf" %}
-{% assign label = "Curriculum Vitae" %}
+  {% assign icon = "fa-solid fa-file-pdf" %}
+  {% assign label = "Curriculum Vitae" %}
+
 {% when "university" %}
-{% assign icon = "fa-solid fa-building-columns" %}
-{% assign label = "University profile" %}
+  {% assign icon = "fa-solid fa-building-columns" %}
+  {% assign label = "University profile" %}
+
+{% when "semantic-scholar" %}
+  {% assign icon = "fa-solid fa-book-open" %}
+  {% assign label = "Semantic Scholar" %}
+
+{% when "osf" %}
+  {% assign icon = "fa-solid fa-flask" %}
+  {% assign label = "Open Science Framework" %}
+
 {% endcase %}
 
-<a href="{{ destination | escape }}" title="{{ label }}" aria-label="{{ label }}" target="_blank" rel="noopener noreferrer">
-<i class="{{ icon }}"></i>
+<a
+  href="{{ destination | escape }}"
+  title="{{ label | escape }}"
+  aria-label="{{ label | escape }}"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <i class="{{ icon }}"></i>
 </a>
 
 {% endif %}
-{% endfor %}
+
+{%- endfor -%}
 </div>
 
-<a class="aim-profile-link" href="{{ member.url | relative_url }}">
-View profile <i class="fa-solid fa-arrow-right"></i>
+{% if member.email_display and member.email_display != "" %}
+
+<p class="aim-member-email">
+  <i class="fa-solid fa-envelope"></i>
+  {{ member.email_display | escape }}
+</p>
+
+{% endif %}
+
+<a
+  class="aim-profile-link"
+  href="{{ member.url | relative_url }}"
+>
+  View profile
+  <i class="fa-solid fa-arrow-right"></i>
 </a>
+
 </div>
+
 </div>
+
 {% endfor %}
+
 </div>
+
 {% endif %}
 
 {% endfor %}
