@@ -46,84 +46,74 @@ layout: default
 
 {% include portrait.html lookup=page.slug %}
 
+{% assign website = page.links.website
+  | default: page.links.home
+  | default: page.links.home-page
+%}
+
+{% assign orcid = page.links.orcid %}
+
+{% assign scholar = page.links.google-scholar
+  | default: page.links.scholar
+%}
+
+{% if website or orcid or scholar %}
+
 <div class="aim-personal-links">
 
-{% for link in page.links %}
+  {% if website and website != "" %}
+  <a
+    href="{{ website | escape }}"
+    target="_blank"
+    rel="noopener noreferrer"
+    title="Personal website"
+  >
+    <i class="fa-solid fa-globe"></i>
+    Website
+  </a>
+  {% endif %}
 
-{% assign key = link[0] %}
-{% assign destination = link[1] %}
-{% assign icon = "fa-solid fa-link" %}
-{% assign label = key %}
+  {% if orcid and orcid != "" %}
 
-{% if destination and destination != "" %}
+    {% unless orcid contains "://" %}
+      {% assign orcid = orcid
+        | prepend: "https://orcid.org/"
+      %}
+    {% endunless %}
 
-{% case key %}
+  <a
+    href="{{ orcid | escape }}"
+    target="_blank"
+    rel="noopener noreferrer"
+    title="ORCID"
+  >
+    <i class="fa-brands fa-orcid"></i>
+    ORCID
+  </a>
+  {% endif %}
 
-{% when "home", "website", "home-page" %}
-  {% assign icon = "fa-solid fa-globe" %}
-  {% assign label = "Website" %}
+  {% if scholar and scholar != "" %}
 
-{% when "orcid" %}
-  {% assign icon = "fa-brands fa-orcid" %}
-  {% assign label = "ORCID" %}
+    {% unless scholar contains "://" %}
+      {% assign scholar = scholar
+        | prepend: "https://scholar.google.com/citations?user="
+      %}
+    {% endunless %}
 
-{% when "google-scholar", "scholar" %}
-  {% assign icon = "fa-brands fa-google" %}
-  {% assign label = "Google Scholar" %}
-
-{% when "linkedin" %}
-  {% assign icon = "fa-brands fa-linkedin" %}
-  {% assign label = "LinkedIn" %}
-
-{% when "github" %}
-  {% assign icon = "fa-brands fa-github" %}
-  {% assign label = "GitHub" %}
-
-{% when "researchgate" %}
-  {% assign icon = "fa-brands fa-researchgate" %}
-  {% assign label = "ResearchGate" %}
-
-{% when "email" %}
-  {% assign icon = "fa-solid fa-envelope" %}
-  {% assign label = "Email" %}
-  {% unless destination contains "mailto:" %}
-    {% assign destination = destination | prepend: "mailto:" %}
-  {% endunless %}
-
-{% when "cv" %}
-  {% assign icon = "fa-solid fa-file-pdf" %}
-  {% assign label = "Curriculum Vitae" %}
-
-{% when "university" %}
-  {% assign icon = "fa-solid fa-building-columns" %}
-  {% assign label = "University Profile" %}
-
-{% when "semantic-scholar" %}
-  {% assign icon = "fa-solid fa-book-open" %}
-  {% assign label = "Semantic Scholar" %}
-
-{% when "osf" %}
-  {% assign icon = "fa-solid fa-flask" %}
-  {% assign label = "Open Science Framework" %}
-
-{% endcase %}
-
-<a
-  href="{{ destination | escape }}"
-  title="{{ label | escape }}"
-  aria-label="{{ label | escape }}"
-  target="_blank"
-  rel="noopener noreferrer"
->
-  <i class="{{ icon }}"></i>
-  {{ label }}
-</a>
-
-{% endif %}
-
-{% endfor %}
+  <a
+    href="{{ scholar | escape }}"
+    target="_blank"
+    rel="noopener noreferrer"
+    title="Google Scholar"
+  >
+    <i class="fa-brands fa-google"></i>
+    Google Scholar
+  </a>
+  {% endif %}
 
 </div>
+
+{% endif %}
 
 {% if page.email_display and page.email_display != "" %}
 
