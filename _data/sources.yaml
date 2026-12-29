@@ -1,5 +1,7 @@
-# AIM Lab publications
-# Journal articles only
+# AI and Measurement (AIM) Lab
+# Clemson University
+# Publications by Lab Members
+# Published journal articles only
 
 - id: doi:10.3389/fneur.2025.1668420
   type: paper
@@ -21,7 +23,15 @@
   tags:
     - machine learning
     - healthcare AI
-    - explainable AI
+    - chronic kidney disease
+
+- id: doi:10.1016/j.smhl.2026.100748
+  type: paper
+  tags:
+    - representation learning
+    - machine learning
+    - healthcare analytics
+    - organizational networks
 
 - id: doi:10.3389/frai.2026.1933178
   type: paper
@@ -36,7 +46,7 @@
   tags:
     - artificial intelligence
     - healthcare analytics
-    - machine learning
+    - learning health systems
 
 - id: doi:10.3389/frai.2026.1934329
   type: paper
