@@ -428,12 +428,18 @@ computational neuroscience, and healthcare analytics.
 
 {% assign publication_count = site.data.citations | size %}
 
-{% assign journal_count = site.data.citations
-  | map: "publisher"
-  | compact
-  | uniq
-  | size
-%}
+{% assign journal_names = "" | split: "," %}
+
+{% for citation in site.data.citations %}
+  {% assign citation_id = citation.id | downcase %}
+  {% unless citation_id contains "10.1109/icipw" %}
+    {% if citation.publisher and citation.publisher != "" %}
+      {% assign journal_names = journal_names | push: citation.publisher %}
+    {% endif %}
+  {% endunless %}
+{% endfor %}
+
+{% assign journal_count = journal_names | uniq | size %}
 
 <div class="aim-publication-summary">
 
