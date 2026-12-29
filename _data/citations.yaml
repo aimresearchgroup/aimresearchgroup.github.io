@@ -53,7 +53,26 @@
   tags:
   - machine learning
   - healthcare AI
-  - explainable AI
+  - chronic kidney disease
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.smhl.2026.100748
+  title: A representation-learning framework for discovering organizational archetypes
+    in medicare diabetes prevention program supplier networks
+  authors:
+  - Patrick O. Akinwumi
+  - Meihua Qian
+  - Oyinkansola A. Babatope
+  - Taiwo A. Olorunsogbon
+  publisher: Smart Health
+  date: '2027-03-01'
+  link: https://doi.org/hc2bjn
+  type: paper
+  tags:
+  - representation learning
+  - machine learning
+  - healthcare analytics
+  - organizational networks
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.3389/frai.2026.1933178
@@ -89,7 +108,7 @@
   tags:
   - artificial intelligence
   - healthcare analytics
-  - machine learning
+  - learning health systems
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.3389/frai.2026.1934329
