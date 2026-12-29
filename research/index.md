@@ -144,25 +144,37 @@ nav:
   color: #475569;
 }
 
-.aim-publications-pending {
+.aim-publication-summary {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 35px;
   max-width: 850px;
-  margin: 30px auto;
-  padding: 35px 25px;
-  border: 1px solid #e5e7eb;
-  border-radius: 8px;
-  background: #f8fafc;
+  margin: 30px auto 40px;
+  padding: 25px 15px;
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.aim-publication-stat {
+  min-width: 130px;
   text-align: center;
 }
 
-.aim-publications-pending i {
-  font-size: 30px;
+.aim-publication-stat-number {
+  display: block;
+  font-size: 32px;
+  font-weight: 600;
   color: #245b85;
-  margin-bottom: 12px;
+  line-height: 1.4;
 }
 
-.aim-publications-pending p {
+.aim-publication-stat-label {
+  display: block;
+  font-size: 13px;
   color: #64748b;
-  line-height: 1.8;
+  margin-top: 5px;
 }
 
 @media (max-width: 800px) {
@@ -196,6 +208,14 @@ nav:
 
   .aim-research-content h2 {
     font-size: 24px;
+  }
+
+  .aim-publication-summary {
+    gap: 20px;
+  }
+
+  .aim-publication-stat-number {
+    font-size: 26px;
   }
 }
 </style>
@@ -396,46 +416,56 @@ measurement, and learning.
 
 {% include section.html %}
 
-## Publications
+## Publications by Lab Members
 
 <p class="aim-publications-intro">
 Explore scholarly publications and research contributions
-from members of the AI and Measurement Lab.
+from members of the AI and Measurement (AIM) Lab.
+Our publications span artificial intelligence,
+educational measurement, learning sciences,
+computational neuroscience, and healthcare analytics.
 </p>
 
-<div class="aim-publications-pending">
+{% assign publication_count = site.data.citations | size %}
 
-<i class="fa-solid fa-book-open"></i>
+{% assign journal_count = site.data.citations
+  | map: "publisher"
+  | compact
+  | uniq
+  | size
+%}
 
-<h3>Research Publications</h3>
+<div class="aim-publication-summary">
 
-<p>
-Our publication collection is currently being updated.
-Please visit our researchers' individual profiles
-to explore their scholarly work.
-</p>
-
-<a href="{{ 'team/' | relative_url }}">
-  Meet our researchers
-  <i class="fa-solid fa-arrow-right"
-     style="font-size: 12px; margin: 0;"></i>
-</a>
-
+<div class="aim-publication-stat">
+  <span class="aim-publication-stat-number">
+    {{ publication_count }}
+  </span>
+  <span class="aim-publication-stat-label">
+    Scholarly Publications
+  </span>
 </div>
 
-{% comment %}
+<div class="aim-publication-stat">
+  <span class="aim-publication-stat-number">
+    {{ journal_count }}
+  </span>
+  <span class="aim-publication-stat-label">
+    Academic Journals
+  </span>
+</div>
 
-Publication search and listing will be restored
-after the demonstration citation database has
-been replaced with AIM Lab publications.
+</div>
 
 {% include search-box.html %}
 
 {% include search-info.html %}
 
-{% include list.html data="citations" component="citation" style="rich" %}
-
-{% endcomment %}
+{% include list.html
+  data="citations"
+  component="citation"
+  style="rich"
+%}
 
 {% include section.html %}
 
