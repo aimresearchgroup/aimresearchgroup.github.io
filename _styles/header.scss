@@ -166,3 +166,28 @@ header[data-big] {
     font-size: var(--large);
   }
 }
+
+/* AIM Lab custom logo sizing */
+
+header[data-big] .logo {
+  width: 340px !important;
+  max-width: 80vw;
+  height: auto !important;
+  flex-shrink: 0;
+}
+
+header[data-big] .logo > img,
+header[data-big] .logo > svg {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  object-fit: contain;
+}
+
+/* Mobile logo sizing */
+
+@media (max-width: 700px) {
+  header[data-big] .logo {
+    width: 240px !important;
+  }
+}
