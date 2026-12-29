@@ -1,60 +1,146 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
-- id: doi:10.1371/journal.pcbi.1007128
-  title: Open collaborative writing with Manubot
+- id: doi:10.3389/fneur.2025.1668420
+  title: Evaluating machine learning models for stroke prediction based on clinical
+    variables
   authors:
-  - Daniel S. Himmelstein
-  - Vincent Rubinetti
-  - David R. Slochower
-  - Dongbo Hu
-  - Venkat S. Malladi
-  - Casey S. Greene
-  - Anthony Gitter
-  publisher: PLOS Computational Biology
-  date: '2020-12-04'
-  link: https://doi.org/c7np
+  - Patrick O. Akinwumi
+  - Stephen Ojo
+  - Thomas I. Nathaniel
+  - James Wanliss
+  - Olukayode Karunwi
+  - Mercy Sulaiman
+  publisher: Frontiers in Neurology
+  date: '2025-09-12'
+  link: https://doi.org/hc2bh7
   type: paper
-  description: Lorem ipsum _dolor_ **sit amet**, consectetur adipiscing elit, sed
-    do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  image: https://journals.plos.org/ploscompbiol/article/figure/image?size=inline&id=info:doi/10.1371/journal.pcbi.1007128.g001&rev=2
-  buttons:
-  - type: manubot
-    link: https://greenelab.github.io/meta-review/
-  - type: source
-    text: Manuscript Source
-    link: https://github.com/greenelab/meta-review
-  - type: website
-    link: http://manubot.org/
   tags:
-  - open science
-  - collaboration
-  repo: greenelab/meta-review
+  - machine learning
+  - healthcare AI
+  - stroke prediction
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.1016/j.csbj.2020.05.017
-  title: Constructing knowledge graphs and their biomedical applications
+- id: doi:10.3389/fnins.2026.1736992
+  title: "Machine learning for Alzheimer\u2019s disease progression under extreme\
+    \ class imbalance"
   authors:
-  - David N. Nicholson
-  - Casey S. Greene
-  publisher: Computational and Structural Biotechnology Journal
-  date: '2020-01-01'
-  link: https://doi.org/gg7m48
-  image: https://ars.els-cdn.com/content/image/1-s2.0-S2001037020302804-gr1.jpg
+  - Patrick O. Akinwumi
+  - Meihua Qian
+  - Taiwo A. Olorunsogbon
+  - Chaoyi Zhou
+  - Siyu Huang
+  publisher: Frontiers in Neuroscience
+  date: '2026-05-25'
+  link: https://doi.org/hc2bh8
+  type: paper
+  tags:
+  - machine learning
+  - computational neuroscience
+  - explainable AI
+  - Alzheimer's disease
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.7554/eLife.32822
-  title: Sci-Hub provides access to nearly all scholarly literature
+- id: doi:10.1016/j.bspc.2026.111420
+  title: Machine learning for early detection of chronic kidney disease
   authors:
-  - Daniel S Himmelstein
-  - Ariel Rodriguez Romero
-  - Jacob G Levernier
-  - Thomas Anthony Munro
-  - Stephen Reid McLaughlin
-  - Bastian Greshake Tzovaras
-  - Casey S Greene
-  publisher: eLife
-  date: '2018-03-01'
-  link: https://doi.org/ckcj
-  image: https://iiif.elifesciences.org/lax:32822%2Felife-32822-fig8-v3.tif/full/863,/0/default.webp
+  - Patrick O. Akinwumi
+  - Meihua Qian
+  - Oyinkansola A. Babatope
+  publisher: Biomedical Signal Processing and Control
+  date: '2027-01-01'
+  link: https://doi.org/hc2bh9
+  type: paper
+  tags:
+  - machine learning
+  - healthcare AI
+  - explainable AI
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.3389/frai.2026.1933178
+  title: 'Artificial intelligence as the More Knowledgeable Other (MKO) 2.0: metadata-driven
+    adaptive scaffolding for narrative comprehension'
+  authors:
+  - Patrick O. Akinwumi
+  - Meihua Qian
+  - Itunu Olaniran Akande
+  - Oyinkansola A. Babatope
+  publisher: Frontiers in Artificial Intelligence
+  date: '2026-10-28'
+  link: https://doi.org/hc2bjb
+  type: paper
+  tags:
+  - artificial intelligence
+  - educational AI
+  - adaptive scaffolding
+  - learning sciences
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.inhs.2026.100125
+  title: An artificial intelligence-enabled dashboard framework for assessing emergency
+    department congestion and optimizing throughput in learning health systems
+  authors:
+  - Patrick O. Akinwumi
+  - Meihua Qian
+  - Oyinkansola A. Babatope
+  publisher: Intelligent Hospital
+  date: '2027-03-01'
+  link: https://doi.org/hc2bjc
+  type: paper
+  tags:
+  - artificial intelligence
+  - healthcare analytics
+  - machine learning
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.3389/frai.2026.1934329
+  title: 'Fairness-aware artificial intelligence tutoring for multilingual learners:
+    evaluating adaptive feedback across L1 and proficiency groups'
+  authors:
+  - Patrick O. Akinwumi
+  - Meihua Qian
+  publisher: Frontiers in Artificial Intelligence
+  date: '2026-09-22'
+  link: https://doi.org/hc2bjd
+  type: paper
+  tags:
+  - educational AI
+  - AI fairness
+  - adaptive learning
+  - multilingual learning
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1007/s44163-026-01917-6
+  title: Tracing learner responsiveness through temporal interaction patterns
+  authors:
+  - Patrick O. Akinwumi
+  - Meihua Qian
+  - Oyinkansola A. Babatope
+  publisher: Discover Artificial Intelligence
+  date: '2026-08-28'
+  link: https://doi.org/hc2bjf
+  type: paper
+  tags:
+  - learning analytics
+  - human-AI interaction
+  - machine learning
+  - educational AI
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.3389/fnins.2026.1737098
+  title: Modelling learning dynamics in autism therapy through explainable multimodal
+    representation learning
+  authors:
+  - Patrick O. Akinwumi
+  - Meihua Qian
+  - Stephen Ojo
+  publisher: Frontiers in Neuroscience
+  date: '2026-07-14'
+  link: https://doi.org/hc2bjg
+  type: paper
+  tags:
+  - computational neuroscience
+  - representation learning
+  - explainable AI
+  - autism research
   plugin: sources.py
   file: sources.yaml
