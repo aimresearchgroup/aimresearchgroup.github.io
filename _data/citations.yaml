@@ -163,3 +163,45 @@
   - autism research
   plugin: sources.py
   file: sources.yaml
+- id: doi:10.1109/ICIPW68931.2025.11386039
+  title: 'The Art Of Ai: how a Multimodal Model Reveals the Secrets of Human Creativity
+    in Paintings'
+  authors:
+  - Zhehan Zhang
+  - Meihua Qian
+  - Li Luo
+  - Ripon Kumar Saha
+  publisher: 2025 IEEE International Conference on Image Processing Workshops (ICIPW)
+  date: '2025-09-14'
+  link: https://doi.org/hc2bjp
+  type: paper
+  tags:
+  - machine learning
+  - multimodal AI
+  - creativity assessment
+  - artistic creativity
+  - computer vision
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1002/jocb.70134
+  title: 'Developing Scientific Creativity in Digital Game Environments: A Framework
+    and Tutorial for Application to Game Design'
+  authors:
+  - Richard Scott
+  - Meihua Qian
+  - Qianyi Gao
+  - Karim Salem
+  - Zhehan Zhang
+  - Haley Congdon
+  publisher: The Journal of Creative Behavior
+  date: '2026-08-25'
+  link: https://doi.org/hc2bjq
+  type: paper
+  tags:
+  - scientific creativity
+  - game-based learning
+  - game design
+  - creativity assessment
+  - STEM education
+  plugin: sources.py
+  file: sources.yaml
