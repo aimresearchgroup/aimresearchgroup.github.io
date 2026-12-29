@@ -1,5 +1,63 @@
-- id: doi:10.xxxx/example
+# AIM Lab publications
+# Journal articles only
+
+- id: doi:10.3389/fneur.2025.1668420
   type: paper
   tags:
     - machine learning
+    - healthcare AI
+    - stroke prediction
+
+- id: doi:10.3389/fnins.2026.1736992
+  type: paper
+  tags:
+    - machine learning
+    - computational neuroscience
+    - explainable AI
+    - Alzheimer's disease
+
+- id: doi:10.1016/j.bspc.2026.111420
+  type: paper
+  tags:
+    - machine learning
+    - healthcare AI
+    - explainable AI
+
+- id: doi:10.3389/frai.2026.1933178
+  type: paper
+  tags:
     - artificial intelligence
+    - educational AI
+    - adaptive scaffolding
+    - learning sciences
+
+- id: doi:10.1016/j.inhs.2026.100125
+  type: paper
+  tags:
+    - artificial intelligence
+    - healthcare analytics
+    - machine learning
+
+- id: doi:10.3389/frai.2026.1934329
+  type: paper
+  tags:
+    - educational AI
+    - AI fairness
+    - adaptive learning
+    - multilingual learning
+
+- id: doi:10.1007/s44163-026-01917-6
+  type: paper
+  tags:
+    - learning analytics
+    - human-AI interaction
+    - machine learning
+    - educational AI
+
+- id: doi:10.3389/fnins.2026.1737098
+  type: paper
+  tags:
+    - computational neuroscience
+    - representation learning
+    - explainable AI
+    - autism research
