@@ -1,28 +1,35 @@
 ---
 ---
 
-$page: 1000px;
-$padding: 40px;
+$page: 1120px;
+$padding: 24px;
 
-section {
-  padding: $padding max($padding, calc((100% - $page) / 2));
-  transition: background var(--transition), color var(--transition);
+main > section {
+  box-sizing: border-box;
+  padding: $padding max(24px, calc((100% - $page) / 2));
+  background: var(--background);
+  transition: background var(--transition),
+              color var(--transition);
 }
 
-section[data-size="wide"] {
-  padding: $padding;
+main > section + section {
+  border-top: 1px solid rgba(128, 128, 128, 0.12);
 }
 
-section[data-size="full"] {
+main > section[data-size="wide"] {
+  padding: 24px;
+}
+
+main > section[data-size="full"] {
   padding: 0;
 }
 
-section[data-size="full"] > * {
+main > section[data-size="full"] > * {
   margin: 0;
   border-radius: 0;
 }
 
-section[data-size="full"] img {
+main > section[data-size="full"] img {
   border-radius: 0;
 }
 
@@ -30,10 +37,29 @@ main > section:last-of-type {
   flex-grow: 1;
 }
 
-main > section:nth-of-type(odd) {
+main > section:nth-of-type(odd),
+main > section:nth-of-type(even) {
   background: var(--background);
 }
 
-main > section:nth-of-type(even) {
-  background: var(--background-alt);
+@media (max-width: 768px) {
+  main > section,
+  main > section[data-size="wide"] {
+    padding: 20px 18px;
+  }
+
+  main > section[data-size="full"] {
+    padding: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  main > section,
+  main > section[data-size="wide"] {
+    padding: 18px 16px;
+  }
+
+  main > section[data-size="full"] {
+    padding: 0;
+  }
 }
