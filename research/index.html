@@ -689,25 +689,37 @@ header[data-big] {
   color: #475569;
 }
 
-.aim-publications-pending {
+.aim-publication-summary {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 35px;
   max-width: 850px;
-  margin: 30px auto;
-  padding: 35px 25px;
-  border: 1px solid #e5e7eb;
-  border-radius: 8px;
-  background: #f8fafc;
+  margin: 30px auto 40px;
+  padding: 25px 15px;
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.aim-publication-stat {
+  min-width: 130px;
   text-align: center;
 }
 
-.aim-publications-pending i {
-  font-size: 30px;
+.aim-publication-stat-number {
+  display: block;
+  font-size: 32px;
+  font-weight: 600;
   color: #245b85;
-  margin-bottom: 12px;
+  line-height: 1.4;
 }
 
-.aim-publications-pending p {
+.aim-publication-stat-label {
+  display: block;
+  font-size: 13px;
   color: #64748b;
-  line-height: 1.8;
+  margin-top: 5px;
 }
 
 @media (max-width: 800px) {
@@ -741,6 +753,14 @@ header[data-big] {
 
   .aim-research-content h2 {
     font-size: 24px;
+  }
+
+  .aim-publication-summary {
+    gap: 20px;
+  }
+
+  .aim-publication-stat-number {
+    font-size: 26px;
   }
 }
 </style>
@@ -956,30 +976,624 @@ measurement, and learning.
   <size></size>
 -->
 
-<h2 id="publications">Publications</h2>
+<h2 id="publications-by-lab-members">Publications by Lab Members</h2>
 
 <p class="aim-publications-intro">
 Explore scholarly publications and research contributions
-from members of the AI and Measurement Lab.
+from members of the AI and Measurement (AIM) Lab.
+Our publications span artificial intelligence,
+educational measurement, learning sciences,
+computational neuroscience, and healthcare analytics.
 </p>
 
-<div class="aim-publications-pending">
+<div class="aim-publication-summary">
 
-<i class="fa-solid fa-book-open"></i>
+<div class="aim-publication-stat">
+  <span class="aim-publication-stat-number">
+    9
+  </span>
+  <span class="aim-publication-stat-label">
+    Scholarly Publications
+  </span>
+</div>
 
-<h3>Research Publications</h3>
+<div class="aim-publication-stat">
+  <span class="aim-publication-stat-number">
+    0
+  </span>
+  <span class="aim-publication-stat-label">
+    Academic Journals
+  </span>
+</div>
 
-<p>
-Our publication collection is currently being updated.
-Please visit our researchers' individual profiles
-to explore their scholarly work.
-</p>
+</div>
 
-<a href="/team/">
-  Meet our researchers
-  <i class="fa-solid fa-arrow-right" style="font-size: 12px; margin: 0;"></i>
-</a>
+<div class="search-box">
+  <input type="text" class="search-input" oninput="onSearchInput(this)" placeholder="Search items on this page">
+  <button disabled data-tooltip="Clear search" aria-label="clear search" onclick="onSearchClear()">
+    <i class="icon fa-solid fa-magnifying-glass"></i>
+  </button>
+</div>
 
+<div class="search-info"></div>
+
+<h3 id="2027">2027</h3>
+
+<div class="citation-container">
+  <div class="citation">
+    
+      <a href="https://doi.org/hc2bjc" class="citation-image" aria-label="An artificial intelligence-enabled dashboard framework for assessing emergency department congestion and optimizing throughput in learning health systems">
+        <img src="" alt="An artificial intelligence-enabled dashboard framework for assessing emergency department congestion and optimizing throughput in learning health systems" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
+    
+
+    <div class="citation-text">
+      
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/hc2bjc" class="citation-title">
+        An artificial intelligence-enabled dashboard framework for assessing emergency department congestion and optimizing throughput in learning health systems
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        Patrick O. Akinwumi, Meihua Qian, Oyinkansola A. Babatope
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Intelligent Hospital</span>
+         · 
+        <span class="citation-date">01 Mar 2027</span>
+         · 
+        <span class="citation-id">doi:10.1016/j.inhs.2026.100125</span>
+      </div>
+
+      
+        
+
+        
+
+        
+          
+
+
+  <div class="tags">
+    
+      <a href='/research/?search="tag:%20artificial-intelligence"' class="tag" data-tooltip='Show items with the tag "artificial-intelligence"'>
+        artificial-intelligence
+      </a>
+    
+      <a href='/research/?search="tag:%20healthcare-analytics"' class="tag" data-tooltip='Show items with the tag "healthcare-analytics"'>
+        healthcare-analytics
+      </a>
+    
+      <a href='/research/?search="tag:%20learning-health-systems"' class="tag" data-tooltip='Show items with the tag "learning-health-systems"'>
+        learning-health-systems
+      </a>
+    
+  </div>
+
+
+        
+      
+    </div>
+  </div>
+</div>
+
+<div class="citation-container">
+  <div class="citation">
+    
+      <a href="https://doi.org/hc2bjn" class="citation-image" aria-label="A representation-learning framework for discovering organizational archetypes in medicare diabetes prevention program supplier networks">
+        <img src="" alt="A representation-learning framework for discovering organizational archetypes in medicare diabetes prevention program supplier networks" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
+    
+
+    <div class="citation-text">
+      
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/hc2bjn" class="citation-title">
+        A representation-learning framework for discovering organizational archetypes in medicare diabetes prevention program supplier networks
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        Patrick O. Akinwumi, Meihua Qian, Oyinkansola A. Babatope, Taiwo A. Olorunsogbon
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Smart Health</span>
+         · 
+        <span class="citation-date">01 Mar 2027</span>
+         · 
+        <span class="citation-id">doi:10.1016/j.smhl.2026.100748</span>
+      </div>
+
+      
+        
+
+        
+
+        
+          
+
+
+  <div class="tags">
+    
+      <a href='/research/?search="tag:%20representation-learning"' class="tag" data-tooltip='Show items with the tag "representation-learning"'>
+        representation-learning
+      </a>
+    
+      <a href='/research/?search="tag:%20machine-learning"' class="tag" data-tooltip='Show items with the tag "machine-learning"'>
+        machine-learning
+      </a>
+    
+      <a href='/research/?search="tag:%20healthcare-analytics"' class="tag" data-tooltip='Show items with the tag "healthcare-analytics"'>
+        healthcare-analytics
+      </a>
+    
+      <a href='/research/?search="tag:%20organizational-networks"' class="tag" data-tooltip='Show items with the tag "organizational-networks"'>
+        organizational-networks
+      </a>
+    
+  </div>
+
+
+        
+      
+    </div>
+  </div>
+</div>
+
+<div class="citation-container">
+  <div class="citation">
+    
+      <a href="https://doi.org/hc2bh9" class="citation-image" aria-label="Machine learning for early detection of chronic kidney disease">
+        <img src="" alt="Machine learning for early detection of chronic kidney disease" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
+    
+
+    <div class="citation-text">
+      
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/hc2bh9" class="citation-title">
+        Machine learning for early detection of chronic kidney disease
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        Patrick O. Akinwumi, Meihua Qian, Oyinkansola A. Babatope
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Biomedical Signal Processing and Control</span>
+         · 
+        <span class="citation-date">01 Jan 2027</span>
+         · 
+        <span class="citation-id">doi:10.1016/j.bspc.2026.111420</span>
+      </div>
+
+      
+        
+
+        
+
+        
+          
+
+
+  <div class="tags">
+    
+      <a href='/research/?search="tag:%20machine-learning"' class="tag" data-tooltip='Show items with the tag "machine-learning"'>
+        machine-learning
+      </a>
+    
+      <a href='/research/?search="tag:%20healthcare-ai"' class="tag" data-tooltip='Show items with the tag "healthcare-ai"'>
+        healthcare-ai
+      </a>
+    
+      <a href='/research/?search="tag:%20chronic-kidney-disease"' class="tag" data-tooltip='Show items with the tag "chronic-kidney-disease"'>
+        chronic-kidney-disease
+      </a>
+    
+  </div>
+
+
+        
+      
+    </div>
+  </div>
+</div>
+
+<h3 id="2026">2026</h3>
+
+<div class="citation-container">
+  <div class="citation">
+    
+      <a href="https://doi.org/hc2bjb" class="citation-image" aria-label="Artificial intelligence as the More Knowledgeable Other MKO 2.0: metadata-driven adaptive scaffolding for narrative comprehension">
+        <img src="" alt="Artificial intelligence as the More Knowledgeable Other MKO 2.0: metadata-driven adaptive scaffolding for narrative comprehension" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
+    
+
+    <div class="citation-text">
+      
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/hc2bjb" class="citation-title">
+        Artificial intelligence as the More Knowledgeable Other (MKO) 2.0: metadata-driven adaptive scaffolding for narrative comprehension
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        Patrick O. Akinwumi, Meihua Qian, Itunu Olaniran Akande, Oyinkansola A. Babatope
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Frontiers in Artificial Intelligence</span>
+         · 
+        <span class="citation-date">28 Oct 2026</span>
+         · 
+        <span class="citation-id">doi:10.3389/frai.2026.1933178</span>
+      </div>
+
+      
+        
+
+        
+
+        
+          
+
+
+  <div class="tags">
+    
+      <a href='/research/?search="tag:%20artificial-intelligence"' class="tag" data-tooltip='Show items with the tag "artificial-intelligence"'>
+        artificial-intelligence
+      </a>
+    
+      <a href='/research/?search="tag:%20educational-ai"' class="tag" data-tooltip='Show items with the tag "educational-ai"'>
+        educational-ai
+      </a>
+    
+      <a href='/research/?search="tag:%20adaptive-scaffolding"' class="tag" data-tooltip='Show items with the tag "adaptive-scaffolding"'>
+        adaptive-scaffolding
+      </a>
+    
+      <a href='/research/?search="tag:%20learning-sciences"' class="tag" data-tooltip='Show items with the tag "learning-sciences"'>
+        learning-sciences
+      </a>
+    
+  </div>
+
+
+        
+      
+    </div>
+  </div>
+</div>
+
+<div class="citation-container">
+  <div class="citation">
+    
+      <a href="https://doi.org/hc2bjd" class="citation-image" aria-label="Fairness-aware artificial intelligence tutoring for multilingual learners: evaluating adaptive feedback across L1 and proficiency groups">
+        <img src="" alt="Fairness-aware artificial intelligence tutoring for multilingual learners: evaluating adaptive feedback across L1 and proficiency groups" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
+    
+
+    <div class="citation-text">
+      
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/hc2bjd" class="citation-title">
+        Fairness-aware artificial intelligence tutoring for multilingual learners: evaluating adaptive feedback across L1 and proficiency groups
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        Patrick O. Akinwumi, Meihua Qian
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Frontiers in Artificial Intelligence</span>
+         · 
+        <span class="citation-date">22 Sep 2026</span>
+         · 
+        <span class="citation-id">doi:10.3389/frai.2026.1934329</span>
+      </div>
+
+      
+        
+
+        
+
+        
+          
+
+
+  <div class="tags">
+    
+      <a href='/research/?search="tag:%20educational-ai"' class="tag" data-tooltip='Show items with the tag "educational-ai"'>
+        educational-ai
+      </a>
+    
+      <a href='/research/?search="tag:%20ai-fairness"' class="tag" data-tooltip='Show items with the tag "ai-fairness"'>
+        ai-fairness
+      </a>
+    
+      <a href='/research/?search="tag:%20adaptive-learning"' class="tag" data-tooltip='Show items with the tag "adaptive-learning"'>
+        adaptive-learning
+      </a>
+    
+      <a href='/research/?search="tag:%20multilingual-learning"' class="tag" data-tooltip='Show items with the tag "multilingual-learning"'>
+        multilingual-learning
+      </a>
+    
+  </div>
+
+
+        
+      
+    </div>
+  </div>
+</div>
+
+<div class="citation-container">
+  <div class="citation">
+    
+      <a href="https://doi.org/hc2bjf" class="citation-image" aria-label="Tracing learner responsiveness through temporal interaction patterns">
+        <img src="" alt="Tracing learner responsiveness through temporal interaction patterns" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
+    
+
+    <div class="citation-text">
+      
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/hc2bjf" class="citation-title">
+        Tracing learner responsiveness through temporal interaction patterns
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        Patrick O. Akinwumi, Meihua Qian, Oyinkansola A. Babatope
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Discover Artificial Intelligence</span>
+         · 
+        <span class="citation-date">28 Aug 2026</span>
+         · 
+        <span class="citation-id">doi:10.1007/s44163-026-01917-6</span>
+      </div>
+
+      
+        
+
+        
+
+        
+          
+
+
+  <div class="tags">
+    
+      <a href='/research/?search="tag:%20learning-analytics"' class="tag" data-tooltip='Show items with the tag "learning-analytics"'>
+        learning-analytics
+      </a>
+    
+      <a href='/research/?search="tag:%20human-ai-interaction"' class="tag" data-tooltip='Show items with the tag "human-ai-interaction"'>
+        human-ai-interaction
+      </a>
+    
+      <a href='/research/?search="tag:%20machine-learning"' class="tag" data-tooltip='Show items with the tag "machine-learning"'>
+        machine-learning
+      </a>
+    
+      <a href='/research/?search="tag:%20educational-ai"' class="tag" data-tooltip='Show items with the tag "educational-ai"'>
+        educational-ai
+      </a>
+    
+  </div>
+
+
+        
+      
+    </div>
+  </div>
+</div>
+
+<div class="citation-container">
+  <div class="citation">
+    
+      <a href="https://doi.org/hc2bjg" class="citation-image" aria-label="Modelling learning dynamics in autism therapy through explainable multimodal representation learning">
+        <img src="" alt="Modelling learning dynamics in autism therapy through explainable multimodal representation learning" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
+    
+
+    <div class="citation-text">
+      
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/hc2bjg" class="citation-title">
+        Modelling learning dynamics in autism therapy through explainable multimodal representation learning
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        Patrick O. Akinwumi, Meihua Qian, Stephen Ojo
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Frontiers in Neuroscience</span>
+         · 
+        <span class="citation-date">14 Jul 2026</span>
+         · 
+        <span class="citation-id">doi:10.3389/fnins.2026.1737098</span>
+      </div>
+
+      
+        
+
+        
+
+        
+          
+
+
+  <div class="tags">
+    
+      <a href='/research/?search="tag:%20computational-neuroscience"' class="tag" data-tooltip='Show items with the tag "computational-neuroscience"'>
+        computational-neuroscience
+      </a>
+    
+      <a href='/research/?search="tag:%20representation-learning"' class="tag" data-tooltip='Show items with the tag "representation-learning"'>
+        representation-learning
+      </a>
+    
+      <a href='/research/?search="tag:%20explainable-ai"' class="tag" data-tooltip='Show items with the tag "explainable-ai"'>
+        explainable-ai
+      </a>
+    
+      <a href='/research/?search="tag:%20autism-research"' class="tag" data-tooltip='Show items with the tag "autism-research"'>
+        autism-research
+      </a>
+    
+  </div>
+
+
+        
+      
+    </div>
+  </div>
+</div>
+
+<div class="citation-container">
+  <div class="citation">
+    
+      <a href="https://doi.org/hc2bh8" class="citation-image" aria-label="Machine learning for Alzheimer s disease progression under extreme class imbalance">
+        <img src="" alt="Machine learning for Alzheimer s disease progression under extreme class imbalance" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
+    
+
+    <div class="citation-text">
+      
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/hc2bh8" class="citation-title">
+        Machine learning for Alzheimer’s disease progression under extreme class imbalance
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        Patrick O. Akinwumi, Meihua Qian, Taiwo A. Olorunsogbon, Chaoyi Zhou, Siyu Huang
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Frontiers in Neuroscience</span>
+         · 
+        <span class="citation-date">25 May 2026</span>
+         · 
+        <span class="citation-id">doi:10.3389/fnins.2026.1736992</span>
+      </div>
+
+      
+        
+
+        
+
+        
+          
+
+
+  <div class="tags">
+    
+      <a href='/research/?search="tag:%20machine-learning"' class="tag" data-tooltip='Show items with the tag "machine-learning"'>
+        machine-learning
+      </a>
+    
+      <a href='/research/?search="tag:%20computational-neuroscience"' class="tag" data-tooltip='Show items with the tag "computational-neuroscience"'>
+        computational-neuroscience
+      </a>
+    
+      <a href='/research/?search="tag:%20explainable-ai"' class="tag" data-tooltip='Show items with the tag "explainable-ai"'>
+        explainable-ai
+      </a>
+    
+      <a href="/research/?search=&quot;tag:%20alzheimer's-disease&quot;" class="tag" data-tooltip="Show items with the tag &quot;alzheimer's-disease&quot;">
+        alzheimer's-disease
+      </a>
+    
+  </div>
+
+
+        
+      
+    </div>
+  </div>
+</div>
+
+<h3 id="2025">2025</h3>
+
+<div class="citation-container">
+  <div class="citation">
+    
+      <a href="https://doi.org/hc2bh7" class="citation-image" aria-label="Evaluating machine learning models for stroke prediction based on clinical variables">
+        <img src="" alt="Evaluating machine learning models for stroke prediction based on clinical variables" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+      </a>
+    
+
+    <div class="citation-text">
+      
+      <i class="icon fa-solid fa-scroll"></i>
+
+      <a href="https://doi.org/hc2bh7" class="citation-title">
+        Evaluating machine learning models for stroke prediction based on clinical variables
+      </a>
+
+      <div class="citation-authors" tabindex="0">
+        Patrick O. Akinwumi, Stephen Ojo, Thomas I. Nathaniel, James Wanliss, Olukayode Karunwi, Mercy Sulaiman
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Frontiers in Neurology</span>
+         · 
+        <span class="citation-date">12 Sep 2025</span>
+         · 
+        <span class="citation-id">doi:10.3389/fneur.2025.1668420</span>
+      </div>
+
+      
+        
+
+        
+
+        
+          
+
+
+  <div class="tags">
+    
+      <a href='/research/?search="tag:%20machine-learning"' class="tag" data-tooltip='Show items with the tag "machine-learning"'>
+        machine-learning
+      </a>
+    
+      <a href='/research/?search="tag:%20healthcare-ai"' class="tag" data-tooltip='Show items with the tag "healthcare-ai"'>
+        healthcare-ai
+      </a>
+    
+      <a href='/research/?search="tag:%20stroke-prediction"' class="tag" data-tooltip='Show items with the tag "stroke-prediction"'>
+        stroke-prediction
+      </a>
+    
+  </div>
+
+
+        
+      
+    </div>
+  </div>
 </div>
   </section>
 
