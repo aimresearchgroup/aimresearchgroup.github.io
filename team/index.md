@@ -106,46 +106,6 @@ nav:
   margin: 6px 0 12px;
 }
 
-.aim-member-links {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 18px;
-  margin: 18px 0 12px;
-}
-
-.aim-member-links:empty {
-  display: none;
-}
-
-.aim-member-links a {
-  color: #245b85;
-  font-size: 21px;
-  text-decoration: none;
-  transition: color 0.2s ease,
-              transform 0.2s ease;
-}
-
-.aim-member-links a:hover {
-  color: #0891b2;
-  transform: translateY(-3px);
-}
-
-.aim-member-email {
-  font-size: 12px;
-  color: #64748b;
-  margin: 12px 0;
-  text-align: center;
-  overflow-wrap: anywhere;
-  line-height: 1.6;
-}
-
-.aim-member-email i {
-  color: #245b85;
-  margin-right: 5px;
-}
-
 .aim-profile-link {
   display: inline-block;
   margin-top: 12px;
@@ -192,18 +152,22 @@ measurement, creativity, and human learning.
 {% for group in groups %}
 
 {% case group %}
+
   {% when "director" %}
     {% assign members = directors %}
     {% assign heading = "Lab Director" %}
     {% assign grid_class = "aim-director-grid" %}
+
   {% when "graduate" %}
     {% assign members = graduates %}
     {% assign heading = "Graduate Researchers" %}
     {% assign grid_class = "aim-team-grid" %}
+
   {% when "collaborator" %}
     {% assign members = collaborators %}
     {% assign heading = "Research Collaborators" %}
     {% assign grid_class = "aim-team-grid" %}
+
 {% endcase %}
 
 {% if members.size > 0 %}
@@ -248,11 +212,17 @@ measurement, creativity, and human learning.
 <p class="aim-member-role">
 
 {% if group == "director" %}
+
 Principal Investigator &amp; Lab Director
+
 {% elsif group == "graduate" %}
+
 Graduate Researcher
+
 {% else %}
+
 Research Collaborator
+
 {% endif %}
 
 </p>
@@ -264,91 +234,6 @@ Research Collaborator
 </p>
 
 {% endunless %}
-
-<div class="aim-member-links">
-{%- for link in member.links -%}
-
-{% assign key = link[0] %}
-{% assign destination = link[1] %}
-{% assign icon = "fa-solid fa-link" %}
-{% assign label = key %}
-
-{% if destination and destination != "" %}
-
-{% case key %}
-
-{% when "home", "website", "home-page" %}
-  {% assign icon = "fa-solid fa-globe" %}
-  {% assign label = "Personal website" %}
-
-{% when "linkedin" %}
-  {% assign icon = "fa-brands fa-linkedin" %}
-  {% assign label = "LinkedIn" %}
-
-{% when "google-scholar", "scholar" %}
-  {% assign icon = "fa-solid fa-graduation-cap" %}
-  {% assign label = "Google Scholar" %}
-
-{% when "orcid" %}
-  {% assign icon = "fa-brands fa-orcid" %}
-  {% assign label = "ORCID" %}
-
-{% when "github" %}
-  {% assign icon = "fa-brands fa-github" %}
-  {% assign label = "GitHub" %}
-
-{% when "researchgate" %}
-  {% assign icon = "fa-brands fa-researchgate" %}
-  {% assign label = "ResearchGate" %}
-
-{% when "email" %}
-  {% assign icon = "fa-solid fa-envelope" %}
-  {% assign label = "Email" %}
-  {% unless destination contains "mailto:" %}
-    {% assign destination = destination | prepend: "mailto:" %}
-  {% endunless %}
-
-{% when "cv" %}
-  {% assign icon = "fa-solid fa-file-pdf" %}
-  {% assign label = "Curriculum Vitae" %}
-
-{% when "university" %}
-  {% assign icon = "fa-solid fa-building-columns" %}
-  {% assign label = "University profile" %}
-
-{% when "semantic-scholar" %}
-  {% assign icon = "fa-solid fa-book-open" %}
-  {% assign label = "Semantic Scholar" %}
-
-{% when "osf" %}
-  {% assign icon = "fa-solid fa-flask" %}
-  {% assign label = "Open Science Framework" %}
-
-{% endcase %}
-
-<a
-  href="{{ destination | escape }}"
-  title="{{ label | escape }}"
-  aria-label="{{ label | escape }}"
-  target="_blank"
-  rel="noopener noreferrer"
->
-  <i class="{{ icon }}"></i>
-</a>
-
-{% endif %}
-
-{%- endfor -%}
-</div>
-
-{% if member.email_display and member.email_display != "" %}
-
-<p class="aim-member-email">
-  <i class="fa-solid fa-envelope"></i>
-  {{ member.email_display | escape }}
-</p>
-
-{% endif %}
 
 <a
   class="aim-profile-link"
