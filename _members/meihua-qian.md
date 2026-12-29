@@ -1,5 +1,6 @@
 ---
 name: "Meihua Qian, Ph.D."
+image: images/meihua.jpeg
 role: pi
 order: 1
 group: director
