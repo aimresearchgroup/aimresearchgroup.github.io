@@ -66,16 +66,10 @@ professional leadership and scholarly service.
 
 Patrick O. Akinwumi is an interdisciplinary artificial
 intelligence researcher and Ph.D. student in Learning
-Sciences at Clemson University.
-
-His research investigates learning as a fundamental
-property of intelligence across biological and artificial
-systems, bridging computational neuroscience,
-cognitive modeling, and machine learning.
-
-His research interests include computational intelligence,
-reinforcement learning, explainable and neuro-symbolic AI,
-and applications in healthcare, education, and
+Sciences at Clemson University. His research investigates learning as a fundamental
+property of intelligence across biological and artificial systems, bridging computational neuroscience,
+cognitive modeling, and machine learning. His research interests include computational intelligence,
+reinforcement learning, explainable and neuro-symbolic AI, and applications in healthcare, education, and
 scientific discovery.
 
 The AIM Lab congratulates Patrick on these achievements
