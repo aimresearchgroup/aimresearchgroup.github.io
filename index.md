@@ -1,3 +1,4 @@
+
 ---
 title: Home
 layout: default
@@ -6,92 +7,172 @@ permalink: /
 
 # AI and Measurement Lab
 
-**Advancing Intelligence. Rethinking Measurement.**
+**Advancing Intelligence. Amplifying Learning.**
 
-The AI and Measurement (AIM) Lab at Clemson University investigates the intersection of artificial intelligence, measurement science, and human intelligence. Our research integrates computational modeling, machine learning, and quantitative methodologies to understand complex phenomena, advance scientific measurement, and develop intelligent systems.
+The AI and Measurement (AIM) Lab at Clemson University investigates the intersection of artificial intelligence, measurement science, and human learning. Our research integrates machine learning, game-based learning, and creativity to understand how people learn, think, and create.
 
-We are driven by a fundamental scientific question: How can we better understand, measure, and model intelligence in humans and machines?
+Our mission is to develop innovative computational methods, measurement approaches, and learning environments that encourage and amplify human learning.
 
 {% include section.html %}
 
-## Research and Innovation
+<style>
+  .aim-research-heading {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 600;
+    margin: 10px 0 15px;
+  }
 
-{% capture text %}
+  .aim-research-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    line-height: 1.8;
+    font-size: 16px;
+  }
 
-Our research bridges artificial intelligence, statistical modeling, and measurement science. We investigate fundamental and applied questions concerning intelligence, human behavior, computational measurement, and the development of rigorous, interpretable, and trustworthy intelligent systems.
+  .aim-research-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto 40px;
+  }
 
-{%
-  include button.html
-  link="research"
-  text="Explore our research"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
-%}
+  .aim-research-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+  }
 
-{% endcapture %}
+  .aim-research-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  }
 
-{%
-  include feature.html
-  image="images/photo.jpg"
-  link="research"
-  title="Our Research"
-  text=text
-%}
+  .aim-research-card img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    margin: 0;
+  }
 
-{% capture text %}
+  .aim-research-content {
+    padding: 24px 20px;
+    text-align: center;
+  }
 
-We translate scientific questions into computational methods, analytical frameworks, and innovative technologies. Our projects bring together interdisciplinary perspectives to address complex challenges at the intersection of artificial intelligence, human intelligence, and measurement.
+  .aim-research-content h3 {
+    font-size: 21px;
+    font-weight: 600;
+    color: #172b45;
+    margin: 0 0 15px;
+  }
 
-{%
-  include button.html
-  link="projects"
-  text="Explore our projects"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
-%}
+  .aim-research-content p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #454b54;
+    text-align: left;
+    margin: 0;
+  }
 
-{% endcapture %}
+  @media (max-width: 850px) {
+    .aim-research-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
 
-{%
-  include feature.html
-  image="images/photo.jpg"
-  link="projects"
-  title="Our Projects"
-  flip=true
-  style="bare"
-  text=text
-%}
+  @media (max-width: 600px) {
+    .aim-research-grid {
+      grid-template-columns: 1fr;
+    }
 
-{% capture text %}
+    .aim-research-card img {
+      height: 230px;
+    }
+  }
+</style>
 
-AIM Lab fosters an interdisciplinary research environment grounded in scientific curiosity, methodological rigor, collaboration, and innovation. We seek to bring together researchers and students interested in advancing the science of intelligence and measurement.
+<h2 class="aim-research-heading">
+  Our Core Research Areas
+</h2>
 
-{%
-  include button.html
-  link="team"
-  text="Meet our team"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
-%}
+<p class="aim-research-intro">
+  Three interconnected research areas.
+  One shared purpose: amplifying human learning.
+</p>
 
-{% endcapture %}
+<div class="aim-research-grid">
 
-{%
-  include feature.html
-  image="images/photo.jpg"
-  link="team"
-  title="Our Team"
-  text=text
-%}
+  <div class="aim-research-card">
+    <img
+      src="{{ '/images/machine-learning.jpg' | relative_url }}"
+      alt="Machine Learning Research"
+    >
+    <div class="aim-research-content">
+      <h3>Machine Learning</h3>
+      <p>
+        We develop and apply machine learning,
+        artificial intelligence, and computational
+        measurement methods to understand learning
+        processes, uncover patterns in human behavior,
+        and advance intelligent and adaptive
+        learning systems.
+      </p>
+    </div>
+  </div>
+
+  <div class="aim-research-card">
+    <img
+      src="{{ '/images/game-based-learning.jpg' | relative_url }}"
+      alt="Game-Based Learning Research"
+    >
+    <div class="aim-research-content">
+      <h3>Game-Based Learning</h3>
+      <p>
+        We investigate how games and interactive
+        environments can enhance learning,
+        foster engagement, and provide innovative
+        opportunities to assess knowledge, skills,
+        and complex cognitive processes.
+      </p>
+    </div>
+  </div>
+
+  <div class="aim-research-card">
+    <img
+      src="{{ '/images/creativity.jpg' | relative_url }}"
+      alt="Creativity Research"
+    >
+    <div class="aim-research-content">
+      <h3>Creativity</h3>
+      <p>
+        We investigate how creativity emerges,
+        develops, and can be measured, while
+        exploring how artificial intelligence
+        and innovative learning environments
+        can foster creative thinking,
+        problem-solving, and human potential.
+      </p>
+    </div>
+  </div>
+
+</div>
 
 {% include section.html %}
 
 ## Collaborate With Us
 
-We welcome opportunities to collaborate with researchers, students, academic institutions, and industry partners who share our interest in artificial intelligence, measurement science, and interdisciplinary scientific discovery.
+We welcome opportunities to collaborate with researchers,
+students, academic institutions, and industry partners
+who share our interest in artificial intelligence,
+measurement science, creativity, and human learning.
 
 {%
   include button.html
