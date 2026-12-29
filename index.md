@@ -1,5 +1,7 @@
-
 ---
+title: Home
+layout: default
+permalink: /
 ---
 
 # AI and Measurement Lab
