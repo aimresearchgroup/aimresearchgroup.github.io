@@ -1422,45 +1422,221 @@ innovative solutions to complex research challenges.
 
 
     </main>
-    
+    <style>
+footer.aim-footer {
+  background: #111111 !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+  padding: 30px 24px 18px !important;
+  margin: 0 !important;
+  min-height: 0 !important;
+  height: auto !important;
+  display: block !important;
+  text-align: left !important;
+  box-shadow: none !important;
+  border-top: 1px solid #333333;
+}
 
+footer.aim-footer::before,
+footer.aim-footer::after {
+  display: none !important;
+}
 
-<footer class="background" style="--image: url('/images/aim-background.jpg')" data-dark="true" data-size="wide">
-  <!--
-    <div>
-      Extra details like contact info or address
+.aim-footer *,
+.aim-footer *::before,
+.aim-footer *::after {
+  box-sizing: border-box;
+}
+
+.aim-footer-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.aim-footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
+}
+
+.aim-footer-brand,
+.aim-footer-links {
+  min-width: 0;
+}
+
+.aim-footer-title {
+  color: #ffffff !important;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0 0 10px;
+  letter-spacing: -0.02em;
+}
+
+.aim-footer p {
+  color: #dddddd !important;
+  font-size: 13px !important;
+  line-height: 1.7 !important;
+  text-align: left !important;
+  margin: 0 !important;
+}
+
+.aim-footer-heading {
+  color: #ffffff !important;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.aim-footer-nav {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 20px;
+}
+
+.aim-footer a {
+  color: #dddddd !important;
+  font-size: 13px;
+  font-weight: 400;
+  text-decoration: none;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.aim-footer a:hover {
+  color: #ffffff !important;
+  text-decoration: underline;
+}
+
+.aim-footer a:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 4px;
+}
+
+.aim-footer-external {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-top: 16px;
+}
+
+.aim-footer-external a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.aim-footer-bottom {
+  border-top: 1px solid #444444;
+  margin-top: 24px;
+  padding-top: 14px;
+}
+
+.aim-footer-bottom p {
+  font-size: 12px !important;
+  color: #cccccc !important;
+}
+
+@media (max-width: 650px) {
+
+  footer.aim-footer {
+    padding: 24px 20px 16px !important;
+  }
+
+  .aim-footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .aim-footer-bottom {
+    margin-top: 20px;
+  }
+}
+</style>
+
+<footer class="aim-footer">
+
+  <div class="aim-footer-inner">
+
+    <div class="aim-footer-grid">
+
+      <div class="aim-footer-brand">
+
+        <div class="aim-footer-title">
+          AIM Lab
+        </div>
+
+        <p>AI and Measurement Lab</p>
+        <p>College of Education</p>
+        <p>Clemson University</p>
+        <p>Clemson, South Carolina, USA</p>
+
+      </div>
+
+      <div class="aim-footer-links">
+
+        <div class="aim-footer-heading">
+          Quick Links
+        </div>
+
+        <nav class="aim-footer-nav" aria-label="Footer navigation">
+
+          <a href="/research/">
+            Research
+          </a>
+
+          <a href="/about/">
+            About
+          </a>
+
+          <a href="/projects/">
+            Projects
+          </a>
+
+          <a href="/team/">
+            Team
+          </a>
+
+          <a href="/blog/">
+            Blog
+          </a>
+
+          <a href="/contact/">
+            Contact
+          </a>
+
+        </nav>
+
+        <div class="aim-footer-external">
+
+          <a href="https://github.com/aimresearchgroup" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+            GitHub
+          </a>
+
+          <a href="https://www.clemson.edu/" target="_blank" rel="noopener noreferrer">
+            Clemson University
+          </a>
+
+        </div>
+
+      </div>
+
     </div>
-  -->
 
-  <div>
-    
-      
-      
-      
+    <div class="aim-footer-bottom">
 
+      <p>
+        © 2026
+        AI and Measurement Lab, Clemson University.
+      </p>
 
+    </div>
 
-  <div class="button-wrapper">
-    <a class="button" href="https://github.com/aimresearchgroup" data-tooltip="GitHub" data-style="bare" aria-label="GitHub">
-      <i class="icon fa-brands fa-github"></i>
-      
-    </a>
   </div>
 
-
-    
-  </div>
-
-  <div>
-    © 2026
-    AIM Lab
-      |   Built with
-    <a href="https://github.com/greenelab/lab-website-template">
-      Lab Website Template
-    </a>
-  </div>
-
-  <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
 </footer>
 
   </body>
