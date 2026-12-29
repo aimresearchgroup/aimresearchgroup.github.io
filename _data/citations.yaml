@@ -419,3 +419,132 @@
   - adolescent development
   plugin: sources.py
   file: sources.yaml
+- id: doi:10.1007/s10643-021-01198-x
+  title: "Promoting Head Start Dual Language Learners\u2019 Social and Emotional Development\
+    \ Through Creative Drama"
+  authors:
+  - Qianyi Gao
+  - Anna Hall
+  - Sandra Linder
+  - Alison Leonard
+  - Meihua Qian
+  publisher: Early Childhood Education Journal
+  date: '2021-04-29'
+  link: https://doi.org/gmm8cr
+  type: paper
+  tags:
+  - creative drama
+  - early childhood education
+  - multilingual learning
+  - social emotional development
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1080/1475939X.2021.1970620
+  title: "Teacher educators\u2019 perspectives and practices towards the Technology\
+    \ Education Technology Competencies (TETCs)"
+  authors:
+  - Danielle Herro
+  - Ryan Visser
+  - Meihua Qian
+  publisher: Technology, Pedagogy and Education
+  date: '2021-09-01'
+  link: https://doi.org/gpswrg
+  type: paper
+  tags:
+  - teacher education
+  - educational technology
+  - technology competencies
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1002/jocb.423
+  title: Illustration of Multilevel Explanatory IRT Model DIF Testing with the Creative
+    Thinking Scale
+  authors:
+  - Meihua Qian
+  - Xianyong Wang
+  publisher: The Journal of Creative Behavior
+  date: '2019-08-13'
+  link: https://doi.org/gmnb5c
+  type: paper
+  tags:
+  - item response theory
+  - differential item functioning
+  - creativity assessment
+  - psychometrics
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1017/9781316979839.005
+  title: Assessment of Creativity
+  authors:
+  - Jonathan A. Plucker
+  - Matthew C. Makel
+  - Meihua Qian
+  publisher: The Cambridge Handbook of Creativity
+  date: '2019-04-30'
+  link: https://doi.org/gqjxdp
+  type: chapter
+  tags:
+  - creativity assessment
+  - educational psychology
+  - measurement
+  - creativity
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1086/696194
+  title: "Using Children\u2019s Drawings to Examine Student Perspectives of Classroom\
+    \ Climate in a School-within-a-School Elementary School"
+  authors:
+  - Jennie L. Farmer
+  - Mindy Spearman
+  - Meihua Qian
+  - Alison E. Leonard
+  - Suzanne Rosenblith
+  publisher: The Elementary School Journal
+  date: '2018-03-01'
+  link: https://doi.org/hc2bjz
+  type: paper
+  tags:
+  - classroom climate
+  - student perspectives
+  - educational psychology
+  - elementary education
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1080/01626620.2016.1226208
+  title: 'Picturing a Classroom Community: Student Drawings as a Pedagogical Tool
+    to Assess Features of Community in the Classroom'
+  authors:
+  - Jennie L. Farmer
+  - Alison E. Leonard
+  - Mindy Spearman
+  - Meihua Qian
+  - Suzanne Rosenblith
+  publisher: Action in Teacher Education
+  date: '2016-10-01'
+  link: https://doi.org/hc2bj2
+  type: paper
+  tags:
+  - classroom community
+  - student drawings
+  - teacher education
+  - educational assessment
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1002/mar.20283
+  title: Do experts and novices evaluate movies the same way?
+  authors:
+  - Jonathan A. Plucker
+  - James C. Kaufman
+  - Jason S. Temple
+  - Meihua Qian
+  publisher: Psychology &amp; Marketing
+  date: '2009-04-17'
+  link: https://doi.org/b98z8p
+  type: paper
+  tags:
+  - creativity
+  - expert evaluation
+  - creative performance
+  - judgment
+  plugin: sources.py
+  file: sources.yaml
