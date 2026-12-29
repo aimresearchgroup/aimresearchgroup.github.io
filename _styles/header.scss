@@ -1,0 +1,62 @@
+
+/* =========================================
+   AIM Lab animated homepage background
+   ========================================= */
+
+header[data-big] {
+  background-size: 115% auto;
+  background-position: center center;
+  animation: aim-background-motion 24s ease-in-out infinite;
+  min-height: 460px;
+}
+
+header[data-big] .title {
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+header[data-big] .subtitle {
+  opacity: 1;
+  color: #ffffff;
+  font-weight: 400;
+}
+
+header[data-big] nav > a {
+  color: #ffffff;
+  transition: color 0.3s ease;
+}
+
+header[data-big] nav > a:hover {
+  color: #F56600;
+}
+
+@keyframes aim-background-motion {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 700px) {
+  header[data-big] {
+    background-size: cover;
+    min-height: 360px;
+  }
+
+  header[data-big] .title {
+    font-size: 32px;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  header[data-big] {
+    animation: none;
+  }
+}
