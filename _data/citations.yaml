@@ -205,3 +205,217 @@
   - STEM education
   plugin: sources.py
   file: sources.yaml
+- id: doi:10.1016/j.tsc.2025.102009
+  title: "The effects of game design on students\u2019 creative performance in video\
+    \ game environments"
+  authors:
+  - Shuyu Huang
+  - Meihua Qian
+  - Qianyi Gao
+  publisher: Thinking Skills and Creativity
+  date: '2026-03-01'
+  link: https://doi.org/hc2bjs
+  type: paper
+  tags:
+  - game-based learning
+  - creativity
+  - game design
+  - creative performance
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1080/10400419.2024.2433359
+  title: 'Examining the Dimensionality of the Self-Perceptions of Creativity Scale
+    Using Psychometric Network Analysis: A Tutorial'
+  authors:
+  - Qianyi Gao
+  - Meihua Qian
+  - Andrew Xianyong Wang
+  - Shenghai Dai
+  publisher: Creativity Research Journal
+  date: '2024-12-04'
+  link: https://doi.org/hc2bjt
+  type: paper
+  tags:
+  - psychometric network analysis
+  - creativity assessment
+  - dimensionality
+  - educational measurement
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.3390/educsci15050555
+  title: 'Psychometric Network Analysis and Dimensionality Assessment: A Software
+    Review'
+  authors:
+  - Meihua Qian
+  - Xianyong Wang
+  - Shenghai Dai
+  publisher: Education Sciences
+  date: '2025-04-30'
+  link: https://doi.org/hc2bjv
+  type: paper
+  tags:
+  - psychometrics
+  - network analysis
+  - dimensionality assessment
+  - statistical modeling
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.3390/educsci15040443
+  title: "Preservice Teachers\u2019 Beliefs About Creative Teachers and Good Teachers"
+  authors:
+  - Qianyi Gao
+  - Meihua Qian
+  publisher: Education Sciences
+  date: '2025-04-01'
+  link: https://doi.org/hc2bjw
+  type: paper
+  tags:
+  - creativity
+  - teacher education
+  - preservice teachers
+  - educational psychology
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1080/1475939X.2023.2199016
+  title: 'Digital interactive case-based instruction: a useful tool to enhance preservice
+    teacher education'
+  authors:
+  - Meihua Qian
+  - D. Matthew Boyer
+  - Qianyi Gao
+  - Penelope Vargas
+  - Elizabeth Leigh Mercer
+  - Andrew Xianyong Wang
+  publisher: Technology, Pedagogy and Education
+  date: '2023-04-12'
+  link: https://doi.org/hc2bjx
+  type: paper
+  tags:
+  - teacher education
+  - case-based learning
+  - educational technology
+  - interactive learning
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.tsc.2019.100571
+  title: Is creativity domain specific or domain general? Evidence from multilevel
+    explanatory item response theory models
+  authors:
+  - Meihua Qian
+  - Jonathan A. Plucker
+  - Xiangdong Yang
+  publisher: Thinking Skills and Creativity
+  date: '2019-09-01'
+  link: https://doi.org/gmnbw4
+  type: paper
+  tags:
+  - creativity assessment
+  - item response theory
+  - psychometrics
+  - multilevel modeling
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1080/10400419.2019.1647758
+  title: Evidence of the Psychometric Integrity of the Creative Personality Scale
+    using Item Response Theory Models
+  authors:
+  - Meihua Qian
+  - Jonathan A. Plucker
+  - Xiangdong Yang
+  publisher: Creativity Research Journal
+  date: '2019-07-03'
+  link: https://doi.org/gmncgz
+  type: paper
+  tags:
+  - creative personality
+  - psychometrics
+  - item response theory
+  - educational measurement
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1080/10400419.2018.1488348
+  title: 'Looking for Renaissance People: Examining Domain Specificity-Generality
+    of Creativity Using Item Response Theory Models'
+  authors:
+  - Meihua Qian
+  - Jonathan A. Plucker
+  publisher: Creativity Research Journal
+  date: '2018-07-03'
+  link: https://doi.org/gmm5p5
+  type: paper
+  tags:
+  - creativity assessment
+  - item response theory
+  - domain specificity
+  - psychometrics
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.chb.2016.05.023
+  title: 'Game-based Learning and 21st century skills: A review of recent research'
+  authors:
+  - Meihua Qian
+  - Karen R. Clark
+  publisher: Computers in Human Behavior
+  date: '2016-10-01'
+  link: https://doi.org/f82vhh
+  type: paper
+  tags:
+  - game-based learning
+  - 21st century skills
+  - educational technology
+  - learning sciences
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1080/10400419.2014.901023
+  title: Is What You See What You Really Get? Comparison of Scoring Techniques in
+    the Assessment of Real-World Divergent Thinking
+  authors:
+  - Jonathan A. Plucker
+  - Meihua Qian
+  - Stephanie L. Schmalensee
+  publisher: Creativity Research Journal
+  date: '2014-04-01'
+  link: https://doi.org/gfkhpr
+  type: paper
+  tags:
+  - divergent thinking
+  - creativity assessment
+  - scoring techniques
+  - educational measurement
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1002/j.2162-6057.2011.tb01081.x
+  title: Is Originality in the Eye of the Beholder? Comparison of Scoring Techniques
+    in the Assessment of Divergent Thinking
+  authors:
+  - JONATHAN A. PLUCKER
+  - MEIHUA QIAN
+  - SHUJUAN WANG
+  publisher: The Journal of Creative Behavior
+  date: '2011-03-01'
+  link: https://doi.org/fx9nnt
+  type: paper
+  tags:
+  - originality
+  - divergent thinking
+  - creativity assessment
+  - psychometrics
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1080/10400410903579585
+  title: A Model of Chinese Adolescents' Creative Personality
+  authors:
+  - Meihua Qian
+  - Jonathan A. Plucker
+  - Jiliang Shen
+  publisher: Creativity Research Journal
+  date: '2010-02-10'
+  link: https://doi.org/bvcqk9
+  type: paper
+  tags:
+  - creative personality
+  - creativity
+  - educational psychology
+  - adolescent development
+  plugin: sources.py
+  file: sources.yaml
