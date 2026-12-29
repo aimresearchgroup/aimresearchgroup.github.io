@@ -1,87 +1,83 @@
 ---
-title: "Patrick O. Akinwumi Receives Multiple Academic and Research Honors"
+title: "Patrick O. Akinwumi: Research Honors and Academic Service, 2025–2026"
 layout: post
 author: "AIM Lab"
 date: 2026-12-29
 news_category: "Achievements"
-description: "AIM Lab graduate researcher Patrick O. Akinwumi receives multiple honors recognizing research excellence, scholarly contributions, and professional service during 2025–2026."
-tags:
-  - awards
-  - research excellence
-  - academic achievements
-  - professional service
+description: "Research awards, institutional honors, and professional service recognizing Patrick O. Akinwumi's contributions to artificial intelligence, educational measurement, and interdisciplinary research."
 ---
 
-The AI and Measurement (AIM) Lab at Clemson University
-recognizes graduate researcher **Patrick O. Akinwumi**
-for a series of academic honors, research achievements,
-and professional service contributions during 2025–2026.
+AIM Lab graduate researcher
+**[Patrick O. Akinwumi](https://patrickakinwumi.github.io/)**
+received multiple academic honors during 2025–2026,
+recognizing contributions to artificial intelligence,
+computational intelligence, educational measurement,
+healthcare research, and scholarly service.
 
-These recognitions reflect his interdisciplinary research
-across artificial intelligence, computational intelligence,
-educational measurement, and healthcare applications.
+## Honors and Awards
 
-## 2026 Honors and Awards
+### 2026
 
-### SCEPUR Distinguished Paper Award — AERA 2026
+- **SCEPUR Distinguished Paper Award —
+  [American Educational Research Association (AERA)](https://www.aera.net/).**
+  Recognition for research on machine-learning approaches
+  to unobtrusive assessment of critical thinking and
+  metacognition in digital environments.
 
-Recognition for research on machine-learning approaches
-to unobtrusive assessment of critical thinking and
-metacognition in digital environments.
+- **Outstanding Reviewer Award —
+  [ACM SIGCHI](https://sigchi.org/) Collective Intelligence Conference.**
+  Recognition for contributions to the conference
+  peer-review process.
 
-### Outstanding Reviewer Award — ACM SIGCHI Collective Intelligence Conference
+- **[Clemson University](https://www.clemson.edu/)
+  Graduate Student Travel Grant (five awards).**
+  Institutional support for scholarly conference
+  dissemination.
 
-Recognition for contributions to the conference
-peer-review process and service to the scholarly
-research community.
+### 2025
 
-### Clemson University Graduate Student Travel Grants
+- **Outstanding Poster Award —
+  [American Psychological Association (APA)](https://www.apa.org/).**
+  Recognition for *Machine Learning for Early Detection
+  of Chronic Kidney Disease*, examining the application
+  of machine learning to early disease detection
+  and healthcare analytics.
 
-Recipient of five graduate student travel grants
-providing institutional support for scholarly
-conference dissemination.
-
-## 2025 Honors and Awards
-
-### Outstanding Poster Award — American Psychological Association (APA)
-
-Recognition for the research presentation:
-
-**Machine Learning for Early Detection of Chronic Kidney Disease**
-
-This research explores the application of machine-learning
-methods to early disease detection and healthcare analytics.
-
-## Academic Leadership and Professional Service
-
-Patrick's academic contributions also extend to
-professional leadership and scholarly service.
+## Academic Leadership and Service
 
 - **Session Chair**, IEEE World Congress on
   Computational Intelligence (WCCI), 2026.
-- **Outstanding Reviewer**, ACM SIGCHI Collective
-  Intelligence Conference, 2026.
+- **Peer-review service**, ACM SIGCHI Collective
+  Intelligence Conference, 2026, recognized through
+  the Outstanding Reviewer Award.
 
-## About the Researcher
+## Research Profile
 
 Patrick O. Akinwumi is an interdisciplinary artificial
 intelligence researcher and Ph.D. student in Learning
-Sciences at Clemson University. His research investigates learning as a fundamental
-property of intelligence across biological and artificial systems, bridging computational neuroscience,
-cognitive modeling, and machine learning. His research interests include computational intelligence,
-reinforcement learning, explainable and neuro-symbolic AI, and applications in healthcare, education, and
+Sciences at Clemson University. His research investigates
+learning across biological and artificial systems,
+integrating computational neuroscience, cognitive
+modeling, and machine learning.
+
+His research interests encompass computational intelligence,
+reinforcement learning, explainable and neuro-symbolic AI,
+and applications in healthcare, education, and
 scientific discovery.
 
-The AIM Lab congratulates Patrick on these achievements
-and his continued contributions to interdisciplinary
-research and the scientific community.
+The AIM Lab congratulates Patrick on his academic
+achievements and contributions to interdisciplinary
+research and scholarly service.
 
 ---
 
-**Learn more**
+**Researcher links:**
+[Personal Website](https://patrickakinwumi.github.io/)
+· [Google Scholar](https://scholar.google.com/citations?user=SB7XBTwAAAAJ&hl=en)
+· [ORCID](https://orcid.org/0009-0003-9777-7755)
 
-- [Patrick O. Akinwumi — Personal Website](https://patrickakinwumi.github.io/)
-- [Google Scholar](https://scholar.google.com/citations?user=SB7XBTwAAAAJ&hl=en)
-- [ORCID](https://orcid.org/0009-0003-9777-7755)
-- [AIM Lab Research and Publications]({{ '/research/' | relative_url }})
-- [Meet Our Researchers]({{ '/team/' | relative_url }})
+**Related:**
+[Conference Contributions]({{ '/2026/12/29/aim-lab-conference-research.html' | relative_url }})
+· [Research and Publications]({{ '/research/' | relative_url }})
+· [Research Team]({{ '/team/' | relative_url }})
+· [All News]({{ '/news/' | relative_url }})
