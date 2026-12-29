@@ -1,17 +1,28 @@
-
 ---
 title: Home
 layout: default
 permalink: /
 ---
 
-# AI and Measurement Lab
+<h1>AI and Measurement Lab</h1>
 
-**Advancing Intelligence. Amplifying Learning.**
+<p>
+  <strong>Advancing Intelligence. Amplifying Learning.</strong>
+</p>
 
-The AI and Measurement (AIM) Lab at Clemson University investigates the intersection of artificial intelligence, measurement science, and human learning. Our research integrates machine learning, game-based learning, and creativity to understand how people learn, think, and create.
+<p>
+  The AI and Measurement (AIM) Lab at Clemson University
+  investigates the intersection of artificial intelligence,
+  measurement science, and human learning. Our research
+  integrates machine learning, game-based learning, and
+  creativity to understand how people learn, think, and create.
+</p>
 
-Our mission is to develop innovative computational methods, measurement approaches, and learning environments that encourage and amplify human learning.
+<p>
+  Our mission is to develop innovative computational methods,
+  measurement approaches, and learning environments that
+  encourage and amplify human learning.
+</p>
 
 {% include section.html %}
 
@@ -111,12 +122,16 @@ Our mission is to develop innovative computational methods, measurement approach
 <div class="aim-research-grid">
 
   <div class="aim-research-card">
+
     <img
       src="{{ '/images/machine-learning.jpg' | relative_url }}"
       alt="Machine Learning Research"
     >
+
     <div class="aim-research-content">
+
       <h3>Machine Learning</h3>
+
       <p>
         We develop and apply machine learning,
         artificial intelligence, and computational
@@ -125,16 +140,22 @@ Our mission is to develop innovative computational methods, measurement approach
         and advance intelligent and adaptive
         learning systems.
       </p>
+
     </div>
+
   </div>
 
   <div class="aim-research-card">
+
     <img
       src="{{ '/images/game-based-learning.jpg' | relative_url }}"
       alt="Game-Based Learning Research"
     >
+
     <div class="aim-research-content">
+
       <h3>Game-Based Learning</h3>
+
       <p>
         We investigate how games and interactive
         environments can enhance learning,
@@ -142,16 +163,22 @@ Our mission is to develop innovative computational methods, measurement approach
         opportunities to assess knowledge, skills,
         and complex cognitive processes.
       </p>
+
     </div>
+
   </div>
 
   <div class="aim-research-card">
+
     <img
       src="{{ '/images/creativity.jpg' | relative_url }}"
       alt="Creativity Research"
     >
+
     <div class="aim-research-content">
+
       <h3>Creativity</h3>
+
       <p>
         We investigate how creativity emerges,
         develops, and can be measured, while
@@ -160,19 +187,23 @@ Our mission is to develop innovative computational methods, measurement approach
         can foster creative thinking,
         problem-solving, and human potential.
       </p>
+
     </div>
+
   </div>
 
 </div>
 
 {% include section.html %}
 
-## Collaborate With Us
+<h2>Collaborate With Us</h2>
 
-We welcome opportunities to collaborate with researchers,
-students, academic institutions, and industry partners
-who share our interest in artificial intelligence,
-measurement science, creativity, and human learning.
+<p>
+  We welcome opportunities to collaborate with researchers,
+  students, academic institutions, and industry partners
+  who share our interest in artificial intelligence,
+  measurement science, creativity, and human learning.
+</p>
 
 {%
   include button.html
