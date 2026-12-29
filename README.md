@@ -5,6 +5,6 @@
 
   # clemsonaimlab's Website
 
-  Visit **[clemsonaimlab.github.io](https://clemsonaimlab.github.io)** 🚀
+  Visit **[aimresearchgroup.github.io](https://aimresearchgroup.github.io)** 🚀
 
   _Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-template-docs)_
