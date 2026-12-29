@@ -1,429 +1,508 @@
 ---
-title: Blog
+title: News
 layout: default
-permalink: /blog/
+permalink: /news/
+description: Latest research publications, academic achievements, announcements, and activities from the AI and Measurement Lab at Clemson University.
 nav:
   order: 5
-  tooltip: Research insights, scientific perspectives, and lab news
+  tooltip: Latest research news and academic activities
 ---
 
 <style>
-.aim-blog-hero {
-  max-width: 950px;
-  margin: 20px auto 50px;
-  text-align: center;
+
+.aim-news {
+  max-width: 1120px;
+  margin: 0 auto;
+  color: #111111;
+  font-family: "Inter", Arial, sans-serif;
+  text-align: left;
 }
 
-.aim-blog-eyebrow {
-  color: #0891b2;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  margin-bottom: 18px;
+.aim-news *,
+.aim-news *::before,
+.aim-news *::after {
+  box-sizing: border-box;
 }
 
-.aim-blog-subtitle {
-  color: #245b85;
-  font-size: 24px;
-  line-height: 1.6;
-  margin: 20px auto;
+.aim-news-header {
+  margin: 0 0 24px;
 }
 
-.aim-blog-intro {
+.aim-news-header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0 0 12px;
+  color: #111111;
+}
+
+.aim-news-header p {
   max-width: 850px;
-  margin: 25px auto;
-  color: #475569;
   font-size: 16px;
-  line-height: 1.95;
-}
-
-.aim-blog-categories {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 22px;
-  max-width: 1100px;
-  margin: 35px auto 50px;
-}
-
-.aim-blog-category {
-  background: #ffffff;
-  border: 1px solid #e5e7eb;
-  border-radius: 8px;
-  padding: 30px 18px;
-  text-align: center;
-  transition: transform 0.3s ease,
-              box-shadow 0.3s ease;
-}
-
-.aim-blog-category:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 25px rgba(0,0,0,0.07);
-}
-
-.aim-blog-category i {
-  font-size: 32px;
-  color: #245b85;
-  margin-bottom: 15px;
-}
-
-.aim-blog-category h3 {
-  color: #172b45;
-  font-size: 18px;
-  margin: 12px 0;
-}
-
-.aim-blog-category p {
-  color: #64748b;
-  font-size: 13px;
-  line-height: 1.8;
+  line-height: 1.7;
+  color: #222222;
   margin: 0;
 }
 
-.aim-blog-section-intro {
-  max-width: 800px;
-  margin: 20px auto 35px;
-  text-align: center;
-  color: #475569;
-  font-size: 15px;
-  line-height: 1.9;
-}
-
-.aim-blog-empty {
-  max-width: 900px;
-  margin: 35px auto;
-  padding: 55px 25px;
-  border: 1px dashed #cbd5e1;
-  border-radius: 10px;
-  background: #f8fafc;
-  text-align: center;
-}
-
-.aim-blog-empty i {
-  color: #245b85;
-  font-size: 45px;
-  margin-bottom: 20px;
-}
-
-.aim-blog-empty h3 {
-  color: #172b45;
-  font-size: 22px;
-  margin: 15px 0;
-}
-
-.aim-blog-empty p {
-  max-width: 650px;
-  margin: 15px auto;
-  color: #64748b;
-  font-size: 15px;
-  line-height: 1.9;
-}
-
-.aim-blog-count {
-  text-align: center;
-  color: #64748b;
-  font-size: 13px;
-  margin: 20px auto;
-}
-
-.aim-blog-connect {
-  max-width: 950px;
-  margin: 40px auto;
-  padding: 45px 25px;
-  background: #f3f7fa;
-  border: 1px solid #e5e7eb;
-  border-radius: 10px;
-  text-align: center;
-}
-
-.aim-blog-connect h2 {
-  color: #172b45;
-  font-size: 27px;
-}
-
-.aim-blog-connect p {
-  max-width: 750px;
-  margin: 20px auto;
-  color: #475569;
-  font-size: 15px;
-  line-height: 1.9;
-}
-
-.aim-blog-buttons {
+.aim-news-filters {
   display: flex;
-  justify-content: center;
   flex-wrap: wrap;
-  gap: 15px;
-  margin-top: 25px;
+  align-items: center;
+  gap: 8px;
+  padding: 18px 0;
+  margin: 0 0 8px;
+  border-top: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
 }
 
-.aim-blog-button {
+.aim-news-filter {
+  appearance: none;
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  padding: 12px 22px;
-  border-radius: 5px;
-  background: #245b85;
-  color: #ffffff !important;
-  text-decoration: none;
+  justify-content: center;
+  background: #ffffff;
+  color: #111111;
+  border: 1px solid #d4d4d4;
+  border-radius: 4px;
+  padding: 8px 14px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.aim-news-filter:hover {
+  background: #f5f5f5;
+}
+
+.aim-news-filter[aria-pressed="true"] {
+  background: #111111;
+  color: #ffffff;
+  border-color: #111111;
+}
+
+.aim-news-filter:focus-visible {
+  outline: 2px solid #111111;
+  outline-offset: 3px;
+}
+
+.aim-news-list {
+  margin: 0;
+}
+
+.aim-news-article {
+  display: block;
+  padding: 24px 0;
+  margin: 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.aim-news-article[hidden] {
+  display: none !important;
+}
+
+.aim-news-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #444444;
+  margin-bottom: 8px;
+}
+
+.aim-news-label {
+  font-weight: 600;
+  color: #111111;
+}
+
+.aim-news-article h2 {
+  font-size: 23px !important;
+  font-weight: 700 !important;
+  line-height: 1.4 !important;
+  margin: 0 0 10px !important;
+  padding: 0 !important;
+  border: none !important;
+}
+
+.aim-news-article h2 a {
+  color: #111111 !important;
+  text-decoration: none !important;
+}
+
+.aim-news-article h2 a:hover {
+  text-decoration: underline !important;
+}
+
+.aim-news-article p {
+  max-width: 850px;
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0 0 10px;
+  color: #222222;
+}
+
+.aim-news-read {
+  display: inline-block;
+  margin-top: 5px;
+  color: #111111 !important;
   font-size: 14px;
-  transition: background 0.2s ease;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
-.aim-blog-button:hover {
-  background: #172b45;
+.aim-news-empty {
+  padding: 24px 0;
+  margin: 0;
 }
 
-.aim-blog-button-secondary {
-  background: transparent;
-  border: 1px solid #245b85;
-  color: #245b85 !important;
+.aim-news-empty[hidden] {
+  display: none !important;
 }
 
-.aim-blog-button-secondary:hover {
-  background: #e5edf4;
+.aim-news-empty h2 {
+  font-size: 22px !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 0 12px !important;
 }
 
-@media (max-width: 900px) {
+.aim-news-empty p {
+  max-width: 750px;
+  margin: 0 0 12px;
+  color: #222222;
+  font-size: 16px;
+  line-height: 1.7;
+}
 
-  .aim-blog-categories {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+.aim-news-count {
+  font-size: 13px;
+  color: #444444;
+  padding: 12px 0 0;
+}
+
+.aim-news-related {
+  border-top: 1px solid #e5e5e5;
+  margin-top: 24px;
+  padding-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
+.aim-news-related a {
+  color: #111111 !important;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+
+  .aim-news-header h1 {
+    font-size: 28px;
   }
 
-  .aim-blog-subtitle {
-    font-size: 21px;
+  .aim-news-filter {
+    padding: 7px 11px;
+    font-size: 12px;
   }
+
+  .aim-news-article {
+    padding: 20px 0;
+  }
+
+  .aim-news-article h2 {
+    font-size: 20px !important;
+  }
+
+  .aim-news-related {
+    flex-direction: column;
+    gap: 10px;
+  }
+
 }
 
-@media (max-width: 500px) {
-
-  .aim-blog-categories {
-    grid-template-columns: 1fr;
-  }
-
-  .aim-blog-eyebrow {
-    letter-spacing: 1.5px;
-  }
-
-  .aim-blog-empty {
-    padding: 35px 20px;
-  }
-}
 </style>
 
-<div class="aim-blog-hero">
+<div class="aim-news">
 
-<p class="aim-blog-eyebrow">
-Discovery · Perspectives · Scientific Communication
-</p>
+  <div class="aim-news-header">
 
-<h1>AIM Lab Insights</h1>
+    <h1>News &amp; Updates</h1>
 
-<p class="aim-blog-subtitle">
-Exploring ideas, sharing discoveries,
-and advancing scientific conversations.
-</p>
+    <p>
+      The latest research developments, publications,
+      academic achievements, and activities from the
+      AI and Measurement Lab at Clemson University.
+    </p>
 
-<p class="aim-blog-intro">
-AIM Lab Insights is a platform for sharing research
-developments, scientific perspectives, academic
-activities, and discoveries from the AI and
-Measurement Lab at Clemson University.
-</p>
+  </div>
 
-<p class="aim-blog-intro">
-Through accessible scientific communication,
-we aim to connect researchers, educators, students,
-and broader communities with emerging ideas
-at the intersection of artificial intelligence,
-measurement science, creativity, and human learning.
-</p>
+  <div class="aim-news-filters"
+       role="group"
+       aria-label="Filter news articles">
 
-</div>
+    <button
+      type="button"
+      class="aim-news-filter"
+      data-filter="all"
+      aria-pressed="true">
+      All News
+    </button>
 
-{% include section.html %}
+    <button
+      type="button"
+      class="aim-news-filter"
+      data-filter="publications"
+      aria-pressed="false">
+      Publications
+    </button>
 
-## Explore Our Insights
+    <button
+      type="button"
+      class="aim-news-filter"
+      data-filter="lab-news"
+      aria-pressed="false">
+      Lab News
+    </button>
 
-<p class="aim-blog-section-intro">
-Discover perspectives, research contributions,
-and academic developments across our
-interdisciplinary research community.
-</p>
+    <button
+      type="button"
+      class="aim-news-filter"
+      data-filter="conferences"
+      aria-pressed="false">
+      Conferences
+    </button>
 
-<div class="aim-blog-categories">
+    <button
+      type="button"
+      class="aim-news-filter"
+      data-filter="achievements"
+      aria-pressed="false">
+      Achievements
+    </button>
 
-<div class="aim-blog-category">
+    <button
+      type="button"
+      class="aim-news-filter"
+      data-filter="research-insights"
+      aria-pressed="false">
+      Research Insights
+    </button>
 
-<i class="fa-solid fa-newspaper"></i>
+  </div>
 
-<h3>Lab News</h3>
+  {% assign post_count = site.posts | size %}
 
-<p>
-Announcements, research milestones,
-lab developments, and achievements
-from our research community.
-</p>
+  <div
+    class="aim-news-count"
+    id="aim-news-count"
+    aria-live="polite">
+    {{ post_count }} published updates
+  </div>
 
-</div>
+  <div class="aim-news-list">
 
-<div class="aim-blog-category">
+    {% for post in site.posts %}
 
-<i class="fa-solid fa-book-open"></i>
+      {% assign news_category = post.news_category | default: post.categories.first | default: "Lab News" %}
+      {% assign category_slug = news_category | slugify %}
 
-<h3>Research Highlights</h3>
+      <article
+        class="aim-news-article"
+        data-category="{{ category_slug | escape }}">
 
-<p>
-Exploring recent publications,
-scientific findings, methodological
-advances, and research contributions.
-</p>
+        <div class="aim-news-meta">
 
-</div>
+          <span class="aim-news-label">
+            {{ news_category | escape }}
+          </span>
 
-<div class="aim-blog-category">
+          <time datetime="{{ post.date | date_to_xmlschema }}">
+            {{ post.date | date: "%B %d, %Y" }}
+          </time>
 
-<i class="fa-solid fa-lightbulb"></i>
+          {% if post.author %}
 
-<h3>Research Perspectives</h3>
+          <span>
+            {{ post.author | escape }}
+          </span>
 
-<p>
-Scientific reflections and emerging
-ideas in artificial intelligence,
-measurement, creativity, and learning.
-</p>
+          {% endif %}
 
-</div>
+        </div>
 
-<div class="aim-blog-category">
+        <h2>
 
-<i class="fa-solid fa-graduation-cap"></i>
+          <a href="{{ post.url | relative_url }}">
+            {{ post.title | escape }}
+          </a>
 
-<h3>Academic Activities</h3>
+        </h2>
 
-<p>
-Conference presentations, workshops,
-seminars, academic engagement,
-and research collaboration.
-</p>
+        <p>
+          {{ post.description
+             | default: post.excerpt
+             | strip_html
+             | truncatewords: 45
+             | escape }}
+        </p>
 
-</div>
+        <a
+          class="aim-news-read"
+          href="{{ post.url | relative_url }}"
+          aria-label="Read more about {{ post.title | escape }}">
+          Read more &rarr;
+        </a>
 
-</div>
+      </article>
 
-{% include section.html %}
+    {% endfor %}
 
-## Latest Articles and Updates
+  </div>
 
-<p class="aim-blog-section-intro">
-Explore research insights, scientific perspectives,
-and updates from members of the AIM Lab.
-</p>
+  <div
+    class="aim-news-empty"
+    id="aim-news-empty"
+    {% if post_count > 0 %}hidden{% endif %}>
 
-{% assign post_count = site.posts | size %}
+    <h2 id="aim-news-empty-title">
+      News and Updates Coming Soon
+    </h2>
 
-{% if post_count > 0 %}
+    <p id="aim-news-empty-message">
+      Research announcements, publication highlights,
+      conference activities, and academic achievements
+      will be shared here as they become available.
+    </p>
 
-<p class="aim-blog-count">
-{{ post_count }} published
-{% if post_count == 1 %}
-article
-{% else %}
-articles
-{% endif %}
-</p>
+    <a href="{{ 'research/' | relative_url }}">
+      Explore our research and publications &rarr;
+    </a>
 
-{% include search-box.html %}
+  </div>
 
-{% include tags.html tags=site.tags %}
+  <div class="aim-news-related">
 
-{% include search-info.html %}
+    <a href="{{ 'research/' | relative_url }}">
+      Research and Publications
+    </a>
 
-{% include list.html data="posts" component="post-excerpt" %}
+    <a href="{{ 'team/' | relative_url }}">
+      Meet Our Team
+    </a>
 
-{% else %}
+    <a href="{{ 'contact/' | relative_url }}">
+      Contact AIM Lab
+    </a>
 
-<div class="aim-blog-empty">
-
-<i class="fa-solid fa-pen-nib"></i>
-
-<h3>New Insights Coming Soon</h3>
-
-<p>
-We look forward to sharing scientific perspectives,
-research highlights, academic developments,
-and stories from our interdisciplinary
-research community.
-</p>
-
-<p>
-In the meantime, explore our research areas
-and scholarly publications to learn more
-about the work of the AIM Lab.
-</p>
-
-<div class="aim-blog-buttons">
-
-<a
-  class="aim-blog-button"
-  href="{{ 'research/' | relative_url }}"
->
-  <i class="fa-solid fa-book-open"></i>
-  Explore Our Research
-</a>
-
-</div>
-
-</div>
-
-{% endif %}
-
-{% include section.html %}
-
-<div class="aim-blog-connect">
-
-<h2>Connecting Science and Community</h2>
-
-<p>
-Scientific discovery extends beyond scholarly
-publications. Through research communication,
-interdisciplinary dialogue, and academic engagement,
-we seek to make scientific ideas accessible
-and encourage meaningful conversations.
-</p>
-
-<p>
-Connect with the AIM Lab to explore our research,
-learn about our team, and discover opportunities
-for interdisciplinary collaboration.
-</p>
-
-<div class="aim-blog-buttons">
-
-<a
-  class="aim-blog-button"
-  href="{{ 'contact/' | relative_url }}"
->
-  <i class="fa-solid fa-envelope"></i>
-  Connect With Us
-</a>
-
-<a
-  class="aim-blog-button aim-blog-button-secondary"
-  href="{{ 'team/' | relative_url }}"
->
-  <i class="fa-solid fa-users"></i>
-  Meet Our Researchers
-</a>
-
-<a
-  class="aim-blog-button aim-blog-button-secondary"
-  href="{{ 'projects/' | relative_url }}"
->
-  <i class="fa-solid fa-microscope"></i>
-  Explore Our Projects
-</a>
+  </div>
 
 </div>
 
-</div>
+<script>
+(function () {
+
+  const newsPage = document.querySelector(".aim-news");
+
+  if (!newsPage) return;
+
+  const filters = newsPage.querySelectorAll(
+    ".aim-news-filter"
+  );
+
+  const articles = newsPage.querySelectorAll(
+    ".aim-news-article"
+  );
+
+  const emptyState = document.getElementById(
+    "aim-news-empty"
+  );
+
+  const emptyTitle = document.getElementById(
+    "aim-news-empty-title"
+  );
+
+  const emptyMessage = document.getElementById(
+    "aim-news-empty-message"
+  );
+
+  const countLabel = document.getElementById(
+    "aim-news-count"
+  );
+
+  function filterNews(category) {
+
+    let visibleCount = 0;
+
+    filters.forEach(function (button) {
+
+      button.setAttribute(
+        "aria-pressed",
+        String(button.dataset.filter === category)
+      );
+
+    });
+
+    articles.forEach(function (article) {
+
+      const show =
+        category === "all" ||
+        article.dataset.category === category;
+
+      article.hidden = !show;
+
+      if (show) visibleCount++;
+
+    });
+
+    countLabel.textContent =
+      visibleCount +
+      (visibleCount === 1
+        ? " published update"
+        : " published updates");
+
+    emptyState.hidden = visibleCount !== 0;
+
+    if (visibleCount === 0) {
+
+      if (category === "all") {
+
+        emptyTitle.textContent =
+          "News and Updates Coming Soon";
+
+        emptyMessage.textContent =
+          "Research announcements, publication highlights, conference activities, and academic achievements will be shared here as they become available.";
+
+      } else {
+
+        emptyTitle.textContent =
+          "No Updates in This Category Yet";
+
+        emptyMessage.textContent =
+          "New updates will appear here when they are published.";
+
+      }
+
+    }
+
+  }
+
+  filters.forEach(function (button) {
+
+    button.addEventListener("click", function () {
+
+      filterNews(button.dataset.filter);
+
+    });
+
+  });
+
+  filterNews("all");
+
+})();
+</script>
