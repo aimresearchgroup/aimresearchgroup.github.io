@@ -1,10 +1,6 @@
 {% assign image = page.header | default: site.header %}
 {% assign dark = page.header-dark | is_nil: site.header-dark | is_nil: true %}
-
-{% assign svg = "images/logo.svg" | file_exists %}
-{% assign png = "images/logo.png" | file_exists %}
-{% assign jpg = "images/logo.jpg" | file_exists %}
-{% assign logo = svg | default: png | default: jpg | default: nil %}
+{% assign logo = "images/aim-logo-transparent.png" %}
 
 <header
   class="background"
@@ -16,35 +12,38 @@
     data-big
   {% endif %}
 >
+
   <a href="{{ "/" | relative_url }}" class="home">
-    {% if logo %}
-      <span class="logo">
-        {% if svg %}
-          {{ svg | file_read }}
-        {% else %}
-          <img src="{{ logo | relative_url | uri_escape }}" alt="logo">
-        {% endif %}
-      </span>
-    {% endif %}
-    {% if site.logo-text != false %}
-      <span class="title-text" data-tooltip="Home">
-        {% if site.title and site.show-title != false %}
-          <span class="title">{{ site.title }}</span>
-        {% endif %}
-        {% if site.subtitle and site.show-subtitle != false %}
-          <span class="subtitle">{{ site.subtitle }}</span>
-        {% endif %}
-      </span>
-    {% endif %}
+
+    <span class="logo">
+      <img
+        src="{{ logo | relative_url | uri_escape }}"
+        alt="AIM Lab"
+      >
+    </span>
+
+    <span class="title-text" data-tooltip="Home">
+      {% if site.subtitle and site.show-subtitle != false %}
+        <span class="subtitle">
+          {{ site.subtitle }}
+        </span>
+      {% endif %}
+    </span>
+
   </a>
 
-  <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
+  <input
+    class="nav-toggle"
+    type="checkbox"
+    aria-label="show/hide nav"
+  >
 
   <nav>
     {% assign pages = site.pages
       | where_exp: "page", "page.nav"
       | sort: "nav.order"
     %}
+
     {% for page in pages %}
       {% if page.nav %}
         <a
@@ -56,11 +55,59 @@
       {% endif %}
     {% endfor %}
   </nav>
+
 </header>
 
-
-{% if page.url == "/" %}
 <style>
+
+/* AIM Lab logo dimensions */
+
+header .logo {
+  display: block;
+  width: 140px !important;
+  height: auto !important;
+  flex-shrink: 0;
+}
+
+header .logo img {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  object-fit: contain;
+}
+
+/* Homepage logo */
+
+header[data-big] .logo {
+  width: 420px !important;
+  max-width: 80vw !important;
+  height: auto !important;
+}
+
+header[data-big] .home {
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+header[data-big] .subtitle {
+  color: #ffffff;
+  opacity: 1;
+  font-size: 18px;
+  font-weight: 400;
+  text-align: center;
+}
+
+header[data-big] nav > a {
+  color: #ffffff;
+}
+
+header[data-big] nav > a:hover {
+  color: #38bdf8;
+}
+
+/* Animated background */
+
 header[data-big] {
   isolation: isolate;
   overflow: hidden;
@@ -75,12 +122,36 @@ header[data-big] {
   z-index: -1;
 }
 
+/* Mobile responsiveness */
+
+@media (max-width: 700px) {
+
+  header[data-big] .logo {
+    width: 280px !important;
+    max-width: 85vw !important;
+  }
+
+  header[data-big] .subtitle {
+    font-size: 15px;
+  }
+
+  header:not([data-big]) .logo {
+    width: 110px !important;
+  }
+
+}
+
+/* Accessibility */
+
 @media (prefers-reduced-motion: reduce) {
   #aim-wave-canvas {
     display: none;
   }
 }
+
 </style>
+
+{% if page.url == "/" %}
 
 <script>
 (() => {
@@ -177,4 +248,5 @@ header[data-big] {
   requestAnimationFrame(animate);
 })();
 </script>
+
 {% endif %}
