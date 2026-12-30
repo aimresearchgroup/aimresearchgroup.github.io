@@ -48,17 +48,17 @@
 <link rel="icon" href="/images/icon.png">
 
 <meta name="title" content="Team">
-<meta name="description" content="AI and Measurement Lab | Clemson University. The AI and Measurement Lab (AIM Lab) at Clemson University is an interdisciplinary research laboratory housed in the Department of Education and Human Development, exploring the intersection of artificial intelligence, measurement science, and data-driven discovery.">
+<meta name="description" content="AI and Measurement Lab | Clemson University. Faculty, graduate researchers, and research collaborators of the AI and Measurement Lab at Clemson University.">
 
 <meta property="og:title" content="Team">
 <meta property="og:site_title" content="AIM Lab">
-<meta property="og:description" content="AI and Measurement Lab | Clemson University. The AI and Measurement Lab (AIM Lab) at Clemson University is an interdisciplinary research laboratory housed in the Department of Education and Human Development, exploring the intersection of artificial intelligence, measurement science, and data-driven discovery.">
+<meta property="og:description" content="AI and Measurement Lab | Clemson University. Faculty, graduate researchers, and research collaborators of the AI and Measurement Lab at Clemson University.">
 <meta property="og:url" content="https://aimresearchgroup.github.io">
 <meta property="og:image" content="/images/share.jpg">
 <meta property="og:locale" content="en_US">
 
 <meta property="twitter:title" content="Team">
-<meta property="twitter:description" content="AI and Measurement Lab | Clemson University. The AI and Measurement Lab (AIM Lab) at Clemson University is an interdisciplinary research laboratory housed in the Department of Education and Human Development, exploring the intersection of artificial intelligence, measurement science, and data-driven discovery.">
+<meta property="twitter:description" content="AI and Measurement Lab | Clemson University. Faculty, graduate researchers, and research collaborators of the AI and Measurement Lab at Clemson University.">
 <meta property="twitter:url" content="https://aimresearchgroup.github.io">
 <meta property="twitter:card" content="summary_large_image">
 <meta property="twitter:image" content="/images/share.jpg">
@@ -74,7 +74,7 @@
       "@type": "WebSite",
     
     "name": "Team",
-    "description": "AI and Measurement Lab | Clemson University. The AI and Measurement Lab (AIM Lab) at Clemson University is an interdisciplinary research laboratory housed in the Department of Education and Human Development, exploring the intersection of artificial intelligence, measurement science, and data-driven discovery.",
+    "description": "AI and Measurement Lab | Clemson University. Faculty, graduate researchers, and research collaborators of the AI and Measurement Lab at Clemson University.",
     "headline": "Team",
     "publisher": {
       "@type": "Organization",
@@ -404,26 +404,26 @@
 
     
       
-        <a href="/research/" data-tooltip="Explore our research">
+        <a href="/about/" data-tooltip="Our mission, vision, and values">
+          About
+        </a>
+      
+    
+      
+        <a href="/research/" data-tooltip="Research areas and publications">
           Research
         </a>
       
     
       
-        <a href="/about/" data-tooltip="Our mission, vision, and objectives">
-          About
+        <a href="/projects/" data-tooltip="Research projects and scientific investigations">
+          Projects
         </a>
       
     
       
         <a href="/team/" data-tooltip="Meet our researchers">
           Team
-        </a>
-      
-    
-      
-        <a href="/projects/" data-tooltip="Research projects and scientific innovation">
-          Projects
         </a>
       
     
@@ -557,178 +557,159 @@ header[data-big] {
 
   <section class="background" data-size="page">
     <style>
-.aim-team-intro {
-  text-align: center;
-  max-width: 850px;
-  margin: 0 auto 40px;
-  line-height: 1.9;
-}
 
-.aim-team-heading {
-  text-align: center;
-  font-size: 28px;
-  font-weight: 600;
-  margin: 35px 0;
-}
-
-.aim-team-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 28px;
+.aim-people {
   max-width: 1100px;
-  margin: 0 auto 45px;
+  margin: 0 auto;
+  color: #111111;
+  text-align: left;
 }
 
-.aim-director-grid {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 45px;
+.aim-people h1 {
+  text-align: left !important;
 }
 
-.aim-director-grid .aim-member-card {
-  width: 320px;
-  max-width: 100%;
+.aim-people .people-heading {
+  font-size: 24px !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  margin: 26px 0 18px !important;
+  padding-bottom: 8px !important;
+  border-bottom: 1px solid #dddddd;
 }
 
-.aim-member-card {
-  background: #ffffff;
-  border: 1px solid #e5e7eb;
-  border-radius: 10px;
-  overflow: hidden;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-  transition: transform 0.3s ease,
-              box-shadow 0.3s ease;
+.aim-people .people-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  margin: 0 0 28px;
+}
+
+.aim-people .person {
+  min-width: 0;
   text-align: center;
-  padding-bottom: 22px;
+  padding: 0;
 }
 
-.aim-member-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
-}
-
-.aim-member-photo {
+.aim-people .person-photo {
   width: 100%;
+  max-width: 200px;
   aspect-ratio: 1 / 1;
   object-fit: cover;
   object-position: center 25%;
   display: block;
-  margin: 0;
+  margin: 0 auto 12px;
+  border-radius: 4px;
 }
 
-.aim-member-placeholder {
+.aim-people .person-placeholder {
   width: 100%;
+  max-width: 200px;
   aspect-ratio: 1 / 1;
-  background: #eef1f5;
+  margin: 0 auto 12px;
+  background: #eeeeee;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #9ca8b7;
-  font-size: 85px;
-}
-
-.aim-member-info {
-  padding: 20px 12px 5px;
-}
-
-.aim-member-name {
-  font-size: 20px;
-  font-weight: 600;
-  color: #172b45;
-  margin: 0 0 8px;
-}
-
-.aim-member-name a {
-  color: inherit;
-  text-decoration: none;
-}
-
-.aim-member-role {
+  color: #777777;
   font-size: 14px;
-  color: #475569;
-  margin: 4px 0;
+  border-radius: 4px;
 }
 
-.aim-member-description {
-  font-size: 13px;
-  color: #64748b;
-  margin: 6px 0 12px;
+.aim-people .person-name {
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  line-height: 1.4 !important;
+  margin: 0 0 5px !important;
+  padding: 0 !important;
+  border: none !important;
+  text-align: center !important;
 }
 
-.aim-profile-link {
-  display: inline-block;
-  margin-top: 12px;
-  font-size: 13px;
-  color: #1677a8;
+.aim-people .person-name a {
+  color: #111111 !important;
   text-decoration: none;
 }
 
-.aim-profile-link:hover {
-  color: #0891b2;
+.aim-people .person-name a:hover {
+  text-decoration: underline;
+}
+
+.aim-people .person-role {
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+  margin: 3px 0 !important;
+  text-align: center !important;
+}
+
+.aim-people .person-description {
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+  margin: 4px 0 !important;
+  text-align: center !important;
+  color: #333333 !important;
 }
 
 @media (max-width: 850px) {
-  .aim-team-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .aim-people .people-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
-@media (max-width: 550px) {
-  .aim-team-grid {
-    grid-template-columns: 1fr;
-    max-width: 350px;
+@media (max-width: 600px) {
+  .aim-people .people-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
   }
 }
+
 </style>
 
-<h1 id="meet-our-team">Meet Our Team</h1>
+<div class="aim-people">
 
-<p class="aim-team-intro">
-The AI and Measurement Lab brings together researchers
-from diverse academic and professional backgrounds
-with a shared commitment to advancing intelligence,
-measurement, creativity, and human learning.
+<h1>Our Team</h1>
+
+<p>
+An interdisciplinary community of researchers in
+artificial intelligence, measurement science,
+creativity, and human learning.
 </p>
-  </section>
-
-  
-  
-  
-
-  <section class="background" data-size="page">
-    <!--
-  <background></background>
-  <dark></dark>
-  <size></size>
--->
-
-<h2 class="aim-team-heading">Lab Director</h2>
-
-<div class="aim-director-grid">
 
 
 
-<div class="aim-member-card">
-
-<a href="/members/meihua-qian.html">
 
 
 
-<img class="aim-member-photo" src="/images/meihua.jpeg" alt="Meihua Qian, Ph.D." loading="lazy">
+
+
+
+
+
+<h2 class="people-heading">Lab Director</h2>
+
+<div class="people-grid">
+
+
+
+<div class="person">
+
+<a href="/members/meihua-qian.html" aria-label="Profile of Meihua Qian, Ph.D.">
+
+
+
+<img class="person-photo" src="/images/meihua.jpeg" alt="Meihua Qian, Ph.D." loading="lazy">
 
 
 
 </a>
 
-<div class="aim-member-info">
-
-<h3 class="aim-member-name">
+<h3 class="person-name">
   <a href="/members/meihua-qian.html">
     Meihua Qian, Ph.D.
   </a>
 </h3>
 
-<p class="aim-member-role">
+<p class="person-role">
 
 
 
@@ -740,46 +721,53 @@ Principal Investigator &amp; Lab Director
 
 
 
-<a class="aim-profile-link" href="/members/meihua-qian.html">
-  View profile
-  <i class="fa-solid fa-arrow-right"></i>
+<p class="person-description">
+  Associate Professor of Educational Psychology and Inquiry Methodology
+</p>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<h2 class="people-heading">Graduate Researchers</h2>
+
+<div class="people-grid">
+
+
+
+<div class="person">
+
+<a href="/members/sara-griffith.html" aria-label="Profile of Sara Griffith">
+
+
+
+<img class="person-photo" src="/images/sarah.jpeg" alt="Sara Griffith" loading="lazy">
+
+
+
 </a>
 
-</div>
-
-</div>
-
-
-
-</div>
-
-<h2 class="aim-team-heading">Graduate Researchers</h2>
-
-<div class="aim-team-grid">
-
-
-
-<div class="aim-member-card">
-
-<a href="/members/sara-griffith.html">
-
-
-
-<img class="aim-member-photo" src="/images/sarah.jpeg" alt="Sara Griffith" loading="lazy">
-
-
-
-</a>
-
-<div class="aim-member-info">
-
-<h3 class="aim-member-name">
+<h3 class="person-name">
   <a href="/members/sara-griffith.html">
     Sara Griffith
   </a>
 </h3>
 
-<p class="aim-member-role">
+<p class="person-role">
 
 
 
@@ -791,44 +779,35 @@ Graduate Researcher
 
 
 
-<p class="aim-member-description">
+<p class="person-description">
   Learning Sciences
 </p>
 
 
 
-<a class="aim-profile-link" href="/members/sara-griffith.html">
-  View profile
-  <i class="fa-solid fa-arrow-right"></i>
-</a>
-
-</div>
-
 </div>
 
 
 
-<div class="aim-member-card">
+<div class="person">
 
-<a href="/members/patrick-akinwumi.html">
+<a href="/members/patrick-akinwumi.html" aria-label="Profile of Patrick O. Akinwumi">
 
 
 
-<img class="aim-member-photo" src="/images/patrick.jpeg" alt="Patrick O. Akinwumi" loading="lazy">
+<img class="person-photo" src="/images/patrick.jpeg" alt="Patrick O. Akinwumi" loading="lazy">
 
 
 
 </a>
 
-<div class="aim-member-info">
-
-<h3 class="aim-member-name">
+<h3 class="person-name">
   <a href="/members/patrick-akinwumi.html">
     Patrick O. Akinwumi
   </a>
 </h3>
 
-<p class="aim-member-role">
+<p class="person-role">
 
 
 
@@ -840,44 +819,35 @@ Graduate Researcher
 
 
 
-<p class="aim-member-description">
+<p class="person-description">
   Learning Sciences
 </p>
 
 
 
-<a class="aim-profile-link" href="/members/patrick-akinwumi.html">
-  View profile
-  <i class="fa-solid fa-arrow-right"></i>
-</a>
-
-</div>
-
 </div>
 
 
 
-<div class="aim-member-card">
+<div class="person">
 
-<a href="/members/adam-quaal.html">
+<a href="/members/adam-quaal.html" aria-label="Profile of Adam Quaal">
 
 
 
-<img class="aim-member-photo" src="/images/adam.jpeg" alt="Adam Quaal" loading="lazy">
+<img class="person-photo" src="/images/adam.jpeg" alt="Adam Quaal" loading="lazy">
 
 
 
 </a>
 
-<div class="aim-member-info">
-
-<h3 class="aim-member-name">
+<h3 class="person-name">
   <a href="/members/adam-quaal.html">
     Adam Quaal
   </a>
 </h3>
 
-<p class="aim-member-role">
+<p class="person-role">
 
 
 
@@ -889,44 +859,35 @@ Graduate Researcher
 
 
 
-<p class="aim-member-description">
+<p class="person-description">
   Learning Sciences
 </p>
 
 
 
-<a class="aim-profile-link" href="/members/adam-quaal.html">
-  View profile
-  <i class="fa-solid fa-arrow-right"></i>
-</a>
-
-</div>
-
 </div>
 
 
 
-<div class="aim-member-card">
+<div class="person">
 
-<a href="/members/zhehan-zhang.html">
+<a href="/members/zhehan-zhang.html" aria-label="Profile of Zhehan (Jay) Zhang">
 
 
 
-<img class="aim-member-photo" src="/images/jay.jpeg" alt="Zhehan (Jay) Zhang" loading="lazy">
+<img class="person-photo" src="/images/jay.jpeg" alt="Zhehan (Jay) Zhang" loading="lazy">
 
 
 
 </a>
 
-<div class="aim-member-info">
-
-<h3 class="aim-member-name">
+<h3 class="person-name">
   <a href="/members/zhehan-zhang.html">
     Zhehan (Jay) Zhang
   </a>
 </h3>
 
-<p class="aim-member-role">
+<p class="person-role">
 
 
 
@@ -938,44 +899,35 @@ Graduate Researcher
 
 
 
-<p class="aim-member-description">
+<p class="person-description">
   Learning Sciences
 </p>
 
 
 
-<a class="aim-profile-link" href="/members/zhehan-zhang.html">
-  View profile
-  <i class="fa-solid fa-arrow-right"></i>
-</a>
-
-</div>
-
 </div>
 
 
 
-<div class="aim-member-card">
+<div class="person">
 
-<a href="/members/li-luo.html">
+<a href="/members/li-luo.html" aria-label="Profile of Li Luo">
 
 
 
-<img class="aim-member-photo" src="/images/li.jpeg" alt="Li Luo" loading="lazy">
+<img class="person-photo" src="/images/li.jpeg" alt="Li Luo" loading="lazy">
 
 
 
 </a>
 
-<div class="aim-member-info">
-
-<h3 class="aim-member-name">
+<h3 class="person-name">
   <a href="/members/li-luo.html">
     Li Luo
   </a>
 </h3>
 
-<p class="aim-member-role">
+<p class="person-role">
 
 
 
@@ -987,44 +939,35 @@ Graduate Researcher
 
 
 
-<p class="aim-member-description">
+<p class="person-description">
   Computer Science
 </p>
 
 
 
-<a class="aim-profile-link" href="/members/li-luo.html">
-  View profile
-  <i class="fa-solid fa-arrow-right"></i>
-</a>
-
-</div>
-
 </div>
 
 
 
-<div class="aim-member-card">
+<div class="person">
 
-<a href="/members/jia-li.html">
+<a href="/members/jia-li.html" aria-label="Profile of Jia Li">
 
 
 
-<img class="aim-member-photo" src="/images/Jia.png" alt="Jia Li" loading="lazy">
+<img class="person-photo" src="/images/Jia.png" alt="Jia Li" loading="lazy">
 
 
 
 </a>
 
-<div class="aim-member-info">
-
-<h3 class="aim-member-name">
+<h3 class="person-name">
   <a href="/members/jia-li.html">
     Jia Li
   </a>
 </h3>
 
-<p class="aim-member-role">
+<p class="person-role">
 
 
 
@@ -1036,46 +979,37 @@ Graduate Researcher
 
 
 
-<p class="aim-member-description">
+<p class="person-description">
   Learning Sciences
 </p>
 
 
 
-<a class="aim-profile-link" href="/members/jia-li.html">
-  View profile
-  <i class="fa-solid fa-arrow-right"></i>
-</a>
-
-</div>
-
 </div>
 
 
 
-<div class="aim-member-card">
+<div class="person">
 
-<a href="/members/bouchra-boukhiar.html">
+<a href="/members/bouchra-boukhiar.html" aria-label="Profile of Bouchra Boukhiar">
 
 
 
-<div class="aim-member-placeholder">
-  <i class="fa-solid fa-user"></i>
+<div class="person-placeholder">
+  Photo unavailable
 </div>
 
 
 
 </a>
 
-<div class="aim-member-info">
-
-<h3 class="aim-member-name">
+<h3 class="person-name">
   <a href="/members/bouchra-boukhiar.html">
     Bouchra Boukhiar
   </a>
 </h3>
 
-<p class="aim-member-role">
+<p class="person-role">
 
 
 
@@ -1087,46 +1021,37 @@ Graduate Researcher
 
 
 
-<p class="aim-member-description">
+<p class="person-description">
   Learning Sciences
 </p>
 
 
 
-<a class="aim-profile-link" href="/members/bouchra-boukhiar.html">
-  View profile
-  <i class="fa-solid fa-arrow-right"></i>
-</a>
-
-</div>
-
 </div>
 
 
 
-<div class="aim-member-card">
+<div class="person">
 
-<a href="/members/richard-scott.html">
+<a href="/members/richard-scott.html" aria-label="Profile of Richard Scott">
 
 
 
-<div class="aim-member-placeholder">
-  <i class="fa-solid fa-user"></i>
+<div class="person-placeholder">
+  Photo unavailable
 </div>
 
 
 
 </a>
 
-<div class="aim-member-info">
-
-<h3 class="aim-member-name">
+<h3 class="person-name">
   <a href="/members/richard-scott.html">
     Richard Scott
   </a>
 </h3>
 
-<p class="aim-member-role">
+<p class="person-role">
 
 
 
@@ -1138,52 +1063,53 @@ Graduate Researcher
 
 
 
-<p class="aim-member-description">
+<p class="person-description">
   Learning Sciences
 </p>
 
 
 
-<a class="aim-profile-link" href="/members/richard-scott.html">
-  View profile
-  <i class="fa-solid fa-arrow-right"></i>
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<h2 class="people-heading">Research Collaborators</h2>
+
+<div class="people-grid">
+
+
+
+<div class="person">
+
+<a href="/members/qianyi-gao.html" aria-label="Profile of Qianyi Gao">
+
+
+
+<img class="person-photo" src="/images/gao.jpeg" alt="Qianyi Gao" loading="lazy">
+
+
+
 </a>
 
-</div>
-
-</div>
-
-
-
-</div>
-
-<h2 class="aim-team-heading">Research Collaborators</h2>
-
-<div class="aim-team-grid">
-
-
-
-<div class="aim-member-card">
-
-<a href="/members/qianyi-gao.html">
-
-
-
-<img class="aim-member-photo" src="/images/gao.jpeg" alt="Qianyi Gao" loading="lazy">
-
-
-
-</a>
-
-<div class="aim-member-info">
-
-<h3 class="aim-member-name">
+<h3 class="person-name">
   <a href="/members/qianyi-gao.html">
     Qianyi Gao
   </a>
 </h3>
 
-<p class="aim-member-role">
+<p class="person-role">
 
 
 
@@ -1195,51 +1121,29 @@ Research Collaborator
 
 
 
-<p class="aim-member-description">
+<p class="person-description">
   Assistant Research Scientist, University of Iowa
 </p>
 
 
 
-<a class="aim-profile-link" href="/members/qianyi-gao.html">
-  View profile
-  <i class="fa-solid fa-arrow-right"></i>
+</div>
+
+
+
+</div>
+
+
+
+
+
+<p>
+<a href="/contact/">
+Prospective students and research collaborators
 </a>
+</p>
 
 </div>
-
-</div>
-
-
-
-</div>
-  </section>
-
-  
-  
-  
-
-  <section class="background" data-size="page">
-    <!--
-  <background></background>
-  <dark></dark>
-  <size></size>
--->
-
-<h2 id="join-our-team">Join Our Team</h2>
-
-<p>We welcome students and researchers interested in
-machine learning, game-based learning, creativity,
-measurement science, and human learning.</p>
-
-<div class="button-wrapper">
-    <a class="button" href="/contact" data-style="bare" data-flip="" aria-label="fa-solid fa-arrow-right">
-      <i class="icon fa-solid fa-arrow-right"></i>
-      
-        <span>Connect with AIM Lab</span>
-      
-    </a>
-  </div>
   </section>
 
 
