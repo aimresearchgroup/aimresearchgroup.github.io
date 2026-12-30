@@ -5,6 +5,7 @@
 
 - id: doi:10.3389/fneur.2025.1668420
   type: paper
+  image: "images/graphical abstract physiology aware.jpg"
   tags:
     - machine learning
     - healthcare AI
