@@ -2,190 +2,167 @@
 title: Team
 layout: default
 permalink: /team/
+description: Faculty, graduate researchers, and research collaborators of the AI and Measurement Lab at Clemson University.
 nav:
-  order: 3
+  order: 4
   tooltip: Meet our researchers
 ---
 
 <style>
-.aim-team-intro {
-  text-align: center;
-  max-width: 850px;
-  margin: 0 auto 40px;
-  line-height: 1.9;
-}
 
-.aim-team-heading {
-  text-align: center;
-  font-size: 28px;
-  font-weight: 600;
-  margin: 35px 0;
-}
-
-.aim-team-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 28px;
+.aim-people {
   max-width: 1100px;
-  margin: 0 auto 45px;
+  margin: 0 auto;
+  color: #111111;
+  text-align: left;
 }
 
-.aim-director-grid {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 45px;
+.aim-people h1 {
+  text-align: left !important;
 }
 
-.aim-director-grid .aim-member-card {
-  width: 320px;
-  max-width: 100%;
+.aim-people .people-heading {
+  font-size: 24px !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+  margin: 26px 0 18px !important;
+  padding-bottom: 8px !important;
+  border-bottom: 1px solid #dddddd;
 }
 
-.aim-member-card {
-  background: #ffffff;
-  border: 1px solid #e5e7eb;
-  border-radius: 10px;
-  overflow: hidden;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-  transition: transform 0.3s ease,
-              box-shadow 0.3s ease;
+.aim-people .people-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  margin: 0 0 28px;
+}
+
+.aim-people .person {
+  min-width: 0;
   text-align: center;
-  padding-bottom: 22px;
+  padding: 0;
 }
 
-.aim-member-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
-}
-
-.aim-member-photo {
+.aim-people .person-photo {
   width: 100%;
+  max-width: 200px;
   aspect-ratio: 1 / 1;
   object-fit: cover;
   object-position: center 25%;
   display: block;
-  margin: 0;
+  margin: 0 auto 12px;
+  border-radius: 4px;
 }
 
-.aim-member-placeholder {
+.aim-people .person-placeholder {
   width: 100%;
+  max-width: 200px;
   aspect-ratio: 1 / 1;
-  background: #eef1f5;
+  margin: 0 auto 12px;
+  background: #eeeeee;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #9ca8b7;
-  font-size: 85px;
-}
-
-.aim-member-info {
-  padding: 20px 12px 5px;
-}
-
-.aim-member-name {
-  font-size: 20px;
-  font-weight: 600;
-  color: #172b45;
-  margin: 0 0 8px;
-}
-
-.aim-member-name a {
-  color: inherit;
-  text-decoration: none;
-}
-
-.aim-member-role {
+  color: #777777;
   font-size: 14px;
-  color: #475569;
-  margin: 4px 0;
+  border-radius: 4px;
 }
 
-.aim-member-description {
-  font-size: 13px;
-  color: #64748b;
-  margin: 6px 0 12px;
+.aim-people .person-name {
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  line-height: 1.4 !important;
+  margin: 0 0 5px !important;
+  padding: 0 !important;
+  border: none !important;
+  text-align: center !important;
 }
 
-.aim-profile-link {
-  display: inline-block;
-  margin-top: 12px;
-  font-size: 13px;
-  color: #1677a8;
+.aim-people .person-name a {
+  color: #111111 !important;
   text-decoration: none;
 }
 
-.aim-profile-link:hover {
-  color: #0891b2;
+.aim-people .person-name a:hover {
+  text-decoration: underline;
+}
+
+.aim-people .person-role {
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+  margin: 3px 0 !important;
+  text-align: center !important;
+}
+
+.aim-people .person-description {
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+  margin: 4px 0 !important;
+  text-align: center !important;
+  color: #333333 !important;
 }
 
 @media (max-width: 850px) {
-  .aim-team-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .aim-people .people-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
-@media (max-width: 550px) {
-  .aim-team-grid {
-    grid-template-columns: 1fr;
-    max-width: 350px;
+@media (max-width: 600px) {
+  .aim-people .people-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
   }
 }
+
 </style>
 
-# Meet Our Team
+<div class="aim-people">
 
-<p class="aim-team-intro">
-The AI and Measurement Lab brings together researchers
-from diverse academic and professional backgrounds
-with a shared commitment to advancing intelligence,
-measurement, creativity, and human learning.
+<h1>Our Team</h1>
+
+<p>
+An interdisciplinary community of researchers in
+artificial intelligence, measurement science,
+creativity, and human learning.
 </p>
-
-{% include section.html %}
-
-{% assign directors = site.members | where: "group", "director" | sort: "order" %}
-{% assign graduates = site.members | where: "group", "graduate" | sort: "order" %}
-{% assign collaborators = site.members | where: "group", "collaborator" | sort: "order" %}
 
 {% assign groups = "director,graduate,collaborator" | split: "," %}
 
 {% for group in groups %}
 
+{% assign members = site.members | where: "group", group | sort: "order" %}
+
 {% case group %}
 
-  {% when "director" %}
-    {% assign members = directors %}
-    {% assign heading = "Lab Director" %}
-    {% assign grid_class = "aim-director-grid" %}
+{% when "director" %}
+  {% assign heading = "Lab Director" %}
 
-  {% when "graduate" %}
-    {% assign members = graduates %}
-    {% assign heading = "Graduate Researchers" %}
-    {% assign grid_class = "aim-team-grid" %}
+{% when "graduate" %}
+  {% assign heading = "Graduate Researchers" %}
 
-  {% when "collaborator" %}
-    {% assign members = collaborators %}
-    {% assign heading = "Research Collaborators" %}
-    {% assign grid_class = "aim-team-grid" %}
+{% when "collaborator" %}
+  {% assign heading = "Research Collaborators" %}
 
 {% endcase %}
 
 {% if members.size > 0 %}
 
-<h2 class="aim-team-heading">{{ heading }}</h2>
+<h2 class="people-heading">{{ heading }}</h2>
 
-<div class="{{ grid_class }}">
+<div class="people-grid">
 
 {% for member in members %}
 
-<div class="aim-member-card">
+<div class="person">
 
-<a href="{{ member.url | relative_url }}">
+<a href="{{ member.url | relative_url }}"
+   aria-label="Profile of {{ member.name | escape }}">
 
 {% if member.image and member.image != "" %}
 
 <img
-  class="aim-member-photo"
+  class="person-photo"
   src="{{ member.image | relative_url }}"
   alt="{{ member.name | escape }}"
   loading="lazy"
@@ -193,23 +170,21 @@ measurement, creativity, and human learning.
 
 {% else %}
 
-<div class="aim-member-placeholder">
-  <i class="fa-solid fa-user"></i>
+<div class="person-placeholder">
+  Photo unavailable
 </div>
 
 {% endif %}
 
 </a>
 
-<div class="aim-member-info">
-
-<h3 class="aim-member-name">
+<h3 class="person-name">
   <a href="{{ member.url | relative_url }}">
-    {{ member.name }}
+    {{ member.name | escape }}
   </a>
 </h3>
 
-<p class="aim-member-role">
+<p class="person-role">
 
 {% if group == "director" %}
 
@@ -227,23 +202,13 @@ Research Collaborator
 
 </p>
 
-{% unless group == "director" %}
+{% if member.description %}
 
-<p class="aim-member-description">
-  {{ member.description }}
+<p class="person-description">
+  {{ member.description | escape }}
 </p>
 
-{% endunless %}
-
-<a
-  class="aim-profile-link"
-  href="{{ member.url | relative_url }}"
->
-  View profile
-  <i class="fa-solid fa-arrow-right"></i>
-</a>
-
-</div>
+{% endif %}
 
 </div>
 
@@ -255,19 +220,10 @@ Research Collaborator
 
 {% endfor %}
 
-{% include section.html %}
+<p>
+<a href="{{ '/contact/' | relative_url }}">
+Prospective students and research collaborators
+</a>
+</p>
 
-## Join Our Team
-
-We welcome students and researchers interested in
-machine learning, game-based learning, creativity,
-measurement science, and human learning.
-
-{%
-  include button.html
-  link="contact"
-  text="Connect with AIM Lab"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
-%}
+</div>
