@@ -14,7 +14,6 @@
   date: '2025-09-12'
   link: https://doi.org/hc2bh7
   type: paper
-  image: images/graphical abstract physiology aware.jpg
   tags:
   - machine learning
   - healthcare AI
@@ -563,6 +562,7 @@
   date: '2026-12-26'
   link: https://doi.org/10.1016/j.inhs.2026.100148
   type: paper
+  image: images/graphical abstract physiology aware.jpg
   tags:
   - machine learning
   - healthcare AI
