@@ -1,3 +1,4 @@
+
 ---
 ---
 
@@ -11,11 +12,20 @@
   --aim-font: "Inter", Arial, Helvetica, sans-serif;
   --aim-black: #111111;
   --aim-text: #222222;
+  --aim-muted: #555555;
   --aim-white: #ffffff;
   --aim-border: #e5e5e5;
+  --aim-width: 1200px;
 }
 
-/* GLOBAL TYPOGRAPHY */
+/* =========================================
+   GLOBAL FOUNDATION
+   ========================================= */
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
 
 body {
   font-family: var(--aim-font) !important;
@@ -25,13 +35,15 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* CONTENT AREA */
-
 main {
-  background: #ffffff !important;
-  color: #111111 !important;
-  font-family: var(--aim-font) !important;
+  width: 100%;
   min-width: 0;
+  max-width: none !important;
+  background: var(--aim-white) !important;
+  color: var(--aim-black) !important;
+  font-family: var(--aim-font) !important;
+  font-size: 16px;
+  line-height: 1.7;
 }
 
 main *,
@@ -40,25 +52,42 @@ main *::after {
   box-sizing: border-box;
 }
 
+/* =========================================
+   CONTENT WIDTH AND SPACING
+   ========================================= */
+
 main > section {
-  padding: 28px max(24px, calc((100% - 1120px) / 2)) !important;
-  background: #ffffff !important;
-  color: #111111 !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+
+  padding: 32px max(
+    24px,
+    calc((100% - var(--aim-width)) / 2)
+  ) !important;
+
+  background: var(--aim-white) !important;
+  color: var(--aim-black) !important;
 }
 
 main > section + section {
-  border-top: 1px solid #e5e5e5 !important;
+  border-top: 1px solid var(--aim-border);
 }
 
 main > section[data-size="wide"] {
-  padding: 28px 24px !important;
+  padding: 32px max(
+    24px,
+    calc((100% - 1400px) / 2)
+  ) !important;
 }
 
 main > section[data-size="full"] {
   padding: 0 !important;
 }
 
-/* HEADINGS */
+/* =========================================
+   HEADINGS
+   ========================================= */
 
 main h1,
 main h2,
@@ -67,32 +96,35 @@ main h4,
 main h5,
 main h6 {
   font-family: var(--aim-font) !important;
-  color: #111111 !important;
+  color: var(--aim-black) !important;
   text-transform: none !important;
   letter-spacing: -0.025em !important;
-  line-height: 1.3 !important;
+  line-height: 1.35 !important;
   text-align: left !important;
+  overflow-wrap: break-word;
 }
 
 main h1 {
-  font-size: clamp(28px, 4vw, 36px) !important;
+  font-size: 34px !important;
   font-weight: 700 !important;
   margin: 0 0 18px !important;
+  padding: 0 !important;
   border: none !important;
 }
 
 main h2 {
-  font-size: 26px !important;
+  font-size: 25px !important;
   font-weight: 700 !important;
-  margin: 20px 0 16px !important;
+  margin: 26px 0 14px !important;
   padding-bottom: 8px !important;
-  border-bottom: 1px solid #e5e5e5 !important;
+  border-bottom: 1px solid var(--aim-border) !important;
 }
 
 main h3 {
-  font-size: 20px !important;
+  font-size: 19px !important;
   font-weight: 600 !important;
-  margin: 12px 0 10px !important;
+  margin: 14px 0 8px !important;
+  padding: 0 !important;
   border: none !important;
 }
 
@@ -101,88 +133,119 @@ main h5,
 main h6 {
   font-size: 17px !important;
   font-weight: 600 !important;
-  margin: 10px 0 !important;
+  margin: 12px 0 8px !important;
 }
 
-/* BODY TEXT */
+/* =========================================
+   BODY TEXT
+   ========================================= */
 
 main p,
 main li,
 main address {
   font-family: var(--aim-font) !important;
-  color: #222222 !important;
-  font-size: 16px !important;
-  font-weight: 400 !important;
-  line-height: 1.7 !important;
+  color: var(--aim-text) !important;
+  line-height: 1.7;
   letter-spacing: normal !important;
-  text-align: left !important;
-  word-spacing: normal !important;
+  text-align: left;
   overflow-wrap: break-word;
 }
 
 main p {
-  margin: 0 0 14px !important;
+  margin: 0 0 12px;
+}
+
+main p:last-child {
+  margin-bottom: 0;
 }
 
 main strong,
 main b {
-  color: #111111 !important;
-  font-weight: 700 !important;
+  color: var(--aim-black);
+  font-weight: 700;
 }
 
-/* LINKS */
+main small {
+  font-size: 14px;
+  color: var(--aim-muted);
+}
+
+main ul,
+main ol {
+  margin: 10px 0 18px;
+  padding-left: 24px;
+}
+
+main li {
+  margin-bottom: 6px;
+}
+
+main hr {
+  border: 0;
+  border-top: 1px solid var(--aim-border);
+  margin: 24px 0;
+}
+
+/* =========================================
+   LINKS
+   ========================================= */
 
 main a:not(.button):not([class*="button"]) {
-  color: #111111 !important;
+  color: var(--aim-black) !important;
   text-decoration: underline;
   text-underline-offset: 3px;
   overflow-wrap: anywhere;
 }
 
 main a:hover {
-  opacity: 0.8;
+  opacity: 0.75;
 }
 
 main a:focus-visible,
 main button:focus-visible {
-  outline: 2px solid #111111;
+  outline: 2px solid var(--aim-black);
   outline-offset: 4px;
 }
 
-/* REMOVE DECORATIVE TEXT COLORS */
+/* =========================================
+   CUSTOM CONTENT
+   ========================================= */
 
-main [class*="eyebrow"],
-main [class*="subtitle"],
-main [class*="intro"],
-main [class*="role"],
-main [class*="number"],
-main [class*="position"],
-main [class*="description"] {
-  color: #222222 !important;
+main [class*="aim-"][class*="eyebrow"],
+main [class*="aim-"][class*="subtitle"],
+main [class*="aim-"][class*="intro"],
+main [class*="aim-"][class*="role"],
+main [class*="aim-"][class*="description"] {
+  color: var(--aim-text) !important;
   font-family: var(--aim-font) !important;
   letter-spacing: normal !important;
 }
 
-main [class*="eyebrow"] {
+main [class*="aim-"][class*="eyebrow"] {
   font-size: 13px !important;
-  font-weight: 600 !important;
+  font-weight: 600;
 }
 
-main [class*="subtitle"] {
+main [class*="aim-"][class*="subtitle"] {
   font-size: 18px !important;
-  font-weight: 500 !important;
+  font-weight: 500;
 }
 
-/* CARDS AND PANELS */
+main [class*="aim-"][class*="hero"] {
+  margin-top: 0 !important;
+  margin-bottom: 24px !important;
+}
+
+main [class*="aim-"][class*="grid"] {
+  gap: 24px;
+}
 
 main [class*="aim-"][class*="card"],
 main [class*="aim-"][class*="panel"] {
-  background: #ffffff !important;
-  color: #111111 !important;
-  border: 1px solid #e5e5e5 !important;
-  border-radius: 4px !important;
+  background: var(--aim-white) !important;
+  color: var(--aim-black) !important;
   box-shadow: none !important;
-  min-width: 0 !important;
+  min-width: 0;
   transform: none !important;
 }
 
@@ -192,41 +255,35 @@ main [class*="aim-"][class*="panel"]:hover {
   transform: none !important;
 }
 
-/* REDUCE EXCESSIVE SPACING */
+/* =========================================
+   TEAM TYPOGRAPHY
+   ========================================= */
 
-main [class*="aim-"][class*="hero"] {
-  margin: 0 auto 24px !important;
+main .aim-member-name {
+  font-size: 17px !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
 }
 
-main [class*="aim-"][class*="grid"] {
-  gap: 20px !important;
-  margin-top: 20px !important;
-  margin-bottom: 24px !important;
+main .aim-member-role,
+main .aim-member-description {
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+  margin: 4px 0 !important;
 }
 
-main [class*="aim-"][class*="intro"] {
-  margin-top: 12px !important;
-  margin-bottom: 16px !important;
+main .aim-member-photo {
+  max-width: 100%;
+  object-fit: cover;
 }
 
-main [class*="aim-"][class*="closing"] {
-  background: #ffffff !important;
-  border: 1px solid #e5e5e5 !important;
-  border-radius: 4px !important;
-  box-shadow: none !important;
-  padding: 24px !important;
-  margin: 20px auto !important;
+main .aim-profile-link {
+  font-size: 14px !important;
 }
 
-/* ICONS */
-
-main i.fa-solid,
-main i.fa-regular,
-main i.fa-brands {
-  color: inherit !important;
-}
-
-/* IMAGES */
+/* =========================================
+   IMAGES AND FIGURES
+   ========================================= */
 
 main img {
   max-width: 100%;
@@ -240,17 +297,25 @@ main figure {
 main figcaption {
   font-family: var(--aim-font) !important;
   font-size: 13px !important;
-  color: #444444 !important;
+  color: var(--aim-muted) !important;
   line-height: 1.5 !important;
 }
 
-/* BUTTONS */
+main i.fa-solid,
+main i.fa-regular,
+main i.fa-brands {
+  color: inherit !important;
+}
+
+/* =========================================
+   BUTTONS
+   ========================================= */
 
 main .button,
 main a[class*="aim-"][class*="button"] {
-  background: #111111 !important;
-  color: #ffffff !important;
-  border: 1px solid #111111 !important;
+  background: var(--aim-black) !important;
+  color: var(--aim-white) !important;
+  border: 1px solid var(--aim-black) !important;
   border-radius: 4px !important;
   box-shadow: none !important;
   font-family: var(--aim-font) !important;
@@ -260,22 +325,26 @@ main a[class*="aim-"][class*="button"] {
 }
 
 main a[class*="button-secondary"] {
-  background: #ffffff !important;
-  color: #111111 !important;
+  background: var(--aim-white) !important;
+  color: var(--aim-black) !important;
 }
 
-/* TAGS */
+/* =========================================
+   TAGS
+   ========================================= */
 
 main .tag,
 main [class*="research-tag"] {
   background: #f5f5f5 !important;
-  color: #222222 !important;
+  color: var(--aim-text) !important;
   border-radius: 3px !important;
   font-size: 12px !important;
   box-shadow: none !important;
 }
 
-/* SEARCH */
+/* =========================================
+   SEARCH AND FORM CONTROLS
+   ========================================= */
 
 main input,
 main select,
@@ -285,30 +354,47 @@ main textarea {
   font-size: 16px !important;
 }
 
-/* TABLES */
+main input[type="search"],
+main input[type="text"] {
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+/* =========================================
+   TABLES
+   ========================================= */
 
 main table {
   font-family: var(--aim-font) !important;
-  font-size: 15px !important;
+  font-size: 15px;
   max-width: 100%;
 }
 
-/* NAVIGATION TYPOGRAPHY */
+/* =========================================
+   HEADER AND FOOTER TYPOGRAPHY
+   ========================================= */
 
 header nav a {
   font-family: var(--aim-font) !important;
   font-size: 14px !important;
   font-weight: 600 !important;
-  letter-spacing: 0 !important;
+  letter-spacing: normal !important;
 }
 
-/* RESPONSIVE LAYOUT */
+footer {
+  font-family: var(--aim-font) !important;
+}
 
-@media (max-width: 768px) {
+/* =========================================
+   TABLET RESPONSIVENESS
+   ========================================= */
+
+@media (max-width: 900px) {
 
   main > section,
   main > section[data-size="wide"] {
-    padding: 24px 20px !important;
+    padding: 28px 24px !important;
   }
 
   main > section[data-size="full"] {
@@ -323,27 +409,21 @@ header nav a {
     font-size: 24px !important;
   }
 
-  main h3 {
-    font-size: 19px !important;
-  }
-
-  main [class*="aim-"][class*="grid"] {
-    grid-template-columns: minmax(0, 1fr) !important;
-    gap: 16px !important;
-  }
-
-  main p,
-  main li {
-    font-size: 16px !important;
+  main .aim-team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   }
 
 }
 
-@media (max-width: 480px) {
+/* =========================================
+   MOBILE RESPONSIVENESS
+   ========================================= */
+
+@media (max-width: 600px) {
 
   main > section,
   main > section[data-size="wide"] {
-    padding: 20px 16px !important;
+    padding: 24px 18px !important;
   }
 
   main > section[data-size="full"] {
@@ -358,15 +438,43 @@ header nav a {
     font-size: 22px !important;
   }
 
+  main h3 {
+    font-size: 18px !important;
+  }
+
+  main .aim-projects-grid,
+  main .aim-contact-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  main .aim-team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 16px !important;
+  }
+
   header nav a {
     font-size: 12px !important;
   }
 
 }
 
-/* REDUCED MOTION */
+@media (max-width: 360px) {
+
+  main .aim-team-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+}
+
+/* =========================================
+   ACCESSIBILITY
+   ========================================= */
 
 @media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
 
   main * {
     animation: none !important;
