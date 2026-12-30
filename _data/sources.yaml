@@ -1,11 +1,5 @@
-# AI and Measurement (AIM) Lab
-# Clemson University
-# Publications by Lab Members
-# Published journal articles only
-
 - id: doi:10.3389/fneur.2025.1668420
   type: paper
-  image: "images/graphical abstract physiology aware.jpg"
   tags:
     - machine learning
     - healthcare AI
@@ -72,6 +66,7 @@
     - representation learning
     - explainable AI
     - autism research
+
 - id: doi:10.1109/ICIPW68931.2025.11386039
   type: paper
   tags:
@@ -89,9 +84,6 @@
     - game design
     - creativity assessment
     - STEM education
-# ==================================================
-# Dr. Meihua Qian — Publications
-# ==================================================
 
 - id: doi:10.1016/j.tsc.2025.102009
   type: paper
@@ -188,7 +180,6 @@
     - creativity
     - educational psychology
     - adolescent development
-# Additional publications by Dr. Meihua Qian
 
 - id: doi:10.1007/s10643-021-01198-x
   type: paper
@@ -244,6 +235,7 @@
     - expert evaluation
     - creative performance
     - judgment
+
 - id: doi:10.1016/j.inhs.2026.100148
   title: Physiology-aware machine learning for diabetes risk prediction and robustness assessment
   authors:
@@ -254,9 +246,10 @@
     - Richard O. Ogunleye
     - John T. Akinwumi
   publisher: Intelligent Hospital
-  date: 2026-12-26
+  date: "2026-12-26"
   link: https://doi.org/10.1016/j.inhs.2026.100148
   type: paper
+  image: "images/graphical abstract physiology aware.jpg"
   tags:
     - machine learning
     - healthcare AI
