@@ -1,0 +1,484 @@
+
+---
+---
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* =========================================
+   AIM LAB — GLOBAL DESIGN SYSTEM
+   ========================================= */
+
+:root {
+  --aim-font: "Inter", Arial, Helvetica, sans-serif;
+  --aim-black: #111111;
+  --aim-text: #222222;
+  --aim-muted: #555555;
+  --aim-white: #ffffff;
+  --aim-border: #e5e5e5;
+  --aim-width: 1200px;
+}
+
+/* =========================================
+   GLOBAL FOUNDATION
+   ========================================= */
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--aim-font) !important;
+  font-size: 16px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+main {
+  width: 100%;
+  min-width: 0;
+  max-width: none !important;
+  background: var(--aim-white) !important;
+  color: var(--aim-black) !important;
+  font-family: var(--aim-font) !important;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+main *,
+main *::before,
+main *::after {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   CONTENT WIDTH AND SPACING
+   ========================================= */
+
+main > section {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+
+  padding: 32px max(
+    24px,
+    calc((100% - var(--aim-width)) / 2)
+  ) !important;
+
+  background: var(--aim-white) !important;
+  color: var(--aim-black) !important;
+}
+
+main > section + section {
+  border-top: 1px solid var(--aim-border);
+}
+
+main > section[data-size="wide"] {
+  padding: 32px max(
+    24px,
+    calc((100% - 1400px) / 2)
+  ) !important;
+}
+
+main > section[data-size="full"] {
+  padding: 0 !important;
+}
+
+/* =========================================
+   HEADINGS
+   ========================================= */
+
+main h1,
+main h2,
+main h3,
+main h4,
+main h5,
+main h6 {
+  font-family: var(--aim-font) !important;
+  color: var(--aim-black) !important;
+  text-transform: none !important;
+  letter-spacing: -0.025em !important;
+  line-height: 1.35 !important;
+  text-align: left !important;
+  overflow-wrap: break-word;
+}
+
+main h1 {
+  font-size: 34px !important;
+  font-weight: 700 !important;
+  margin: 0 0 18px !important;
+  padding: 0 !important;
+  border: none !important;
+}
+
+main h2 {
+  font-size: 25px !important;
+  font-weight: 700 !important;
+  margin: 26px 0 14px !important;
+  padding-bottom: 8px !important;
+  border-bottom: 1px solid var(--aim-border) !important;
+}
+
+main h3 {
+  font-size: 19px !important;
+  font-weight: 600 !important;
+  margin: 14px 0 8px !important;
+  padding: 0 !important;
+  border: none !important;
+}
+
+main h4,
+main h5,
+main h6 {
+  font-size: 17px !important;
+  font-weight: 600 !important;
+  margin: 12px 0 8px !important;
+}
+
+/* =========================================
+   BODY TEXT
+   ========================================= */
+
+main p,
+main li,
+main address {
+  font-family: var(--aim-font) !important;
+  color: var(--aim-text) !important;
+  line-height: 1.7;
+  letter-spacing: normal !important;
+  text-align: left;
+  overflow-wrap: break-word;
+}
+
+main p {
+  margin: 0 0 12px;
+}
+
+main p:last-child {
+  margin-bottom: 0;
+}
+
+main strong,
+main b {
+  color: var(--aim-black);
+  font-weight: 700;
+}
+
+main small {
+  font-size: 14px;
+  color: var(--aim-muted);
+}
+
+main ul,
+main ol {
+  margin: 10px 0 18px;
+  padding-left: 24px;
+}
+
+main li {
+  margin-bottom: 6px;
+}
+
+main hr {
+  border: 0;
+  border-top: 1px solid var(--aim-border);
+  margin: 24px 0;
+}
+
+/* =========================================
+   LINKS
+   ========================================= */
+
+main a:not(.button):not([class*="button"]) {
+  color: var(--aim-black) !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+main a:hover {
+  opacity: 0.75;
+}
+
+main a:focus-visible,
+main button:focus-visible {
+  outline: 2px solid var(--aim-black);
+  outline-offset: 4px;
+}
+
+/* =========================================
+   CUSTOM CONTENT
+   ========================================= */
+
+main [class*="aim-"][class*="eyebrow"],
+main [class*="aim-"][class*="subtitle"],
+main [class*="aim-"][class*="intro"],
+main [class*="aim-"][class*="role"],
+main [class*="aim-"][class*="description"] {
+  color: var(--aim-text) !important;
+  font-family: var(--aim-font) !important;
+  letter-spacing: normal !important;
+}
+
+main [class*="aim-"][class*="eyebrow"] {
+  font-size: 13px !important;
+  font-weight: 600;
+}
+
+main [class*="aim-"][class*="subtitle"] {
+  font-size: 18px !important;
+  font-weight: 500;
+}
+
+main [class*="aim-"][class*="hero"] {
+  margin-top: 0 !important;
+  margin-bottom: 24px !important;
+}
+
+main [class*="aim-"][class*="grid"] {
+  gap: 24px;
+}
+
+main [class*="aim-"][class*="card"],
+main [class*="aim-"][class*="panel"] {
+  background: var(--aim-white) !important;
+  color: var(--aim-black) !important;
+  box-shadow: none !important;
+  min-width: 0;
+  transform: none !important;
+}
+
+main [class*="aim-"][class*="card"]:hover,
+main [class*="aim-"][class*="panel"]:hover {
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+/* =========================================
+   TEAM TYPOGRAPHY
+   ========================================= */
+
+main .aim-member-name {
+  font-size: 17px !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+}
+
+main .aim-member-role,
+main .aim-member-description {
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+  margin: 4px 0 !important;
+}
+
+main .aim-member-photo {
+  max-width: 100%;
+  object-fit: cover;
+}
+
+main .aim-profile-link {
+  font-size: 14px !important;
+}
+
+/* =========================================
+   IMAGES AND FIGURES
+   ========================================= */
+
+main img {
+  max-width: 100%;
+  vertical-align: middle;
+}
+
+main figure {
+  max-width: 100%;
+}
+
+main figcaption {
+  font-family: var(--aim-font) !important;
+  font-size: 13px !important;
+  color: var(--aim-muted) !important;
+  line-height: 1.5 !important;
+}
+
+main i.fa-solid,
+main i.fa-regular,
+main i.fa-brands {
+  color: inherit !important;
+}
+
+/* =========================================
+   BUTTONS
+   ========================================= */
+
+main .button,
+main a[class*="aim-"][class*="button"] {
+  background: var(--aim-black) !important;
+  color: var(--aim-white) !important;
+  border: 1px solid var(--aim-black) !important;
+  border-radius: 4px !important;
+  box-shadow: none !important;
+  font-family: var(--aim-font) !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+main a[class*="button-secondary"] {
+  background: var(--aim-white) !important;
+  color: var(--aim-black) !important;
+}
+
+/* =========================================
+   TAGS
+   ========================================= */
+
+main .tag,
+main [class*="research-tag"] {
+  background: #f5f5f5 !important;
+  color: var(--aim-text) !important;
+  border-radius: 3px !important;
+  font-size: 12px !important;
+  box-shadow: none !important;
+}
+
+/* =========================================
+   SEARCH AND FORM CONTROLS
+   ========================================= */
+
+main input,
+main select,
+main textarea {
+  max-width: 100%;
+  font-family: var(--aim-font) !important;
+  font-size: 16px !important;
+}
+
+main input[type="search"],
+main input[type="text"] {
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+/* =========================================
+   TABLES
+   ========================================= */
+
+main table {
+  font-family: var(--aim-font) !important;
+  font-size: 15px;
+  max-width: 100%;
+}
+
+/* =========================================
+   HEADER AND FOOTER TYPOGRAPHY
+   ========================================= */
+
+header nav a {
+  font-family: var(--aim-font) !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  letter-spacing: normal !important;
+}
+
+footer {
+  font-family: var(--aim-font) !important;
+}
+
+/* =========================================
+   TABLET RESPONSIVENESS
+   ========================================= */
+
+@media (max-width: 900px) {
+
+  main > section,
+  main > section[data-size="wide"] {
+    padding: 28px 24px !important;
+  }
+
+  main > section[data-size="full"] {
+    padding: 0 !important;
+  }
+
+  main h1 {
+    font-size: 30px !important;
+  }
+
+  main h2 {
+    font-size: 24px !important;
+  }
+
+  main .aim-team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+   ========================================= */
+
+@media (max-width: 600px) {
+
+  main > section,
+  main > section[data-size="wide"] {
+    padding: 24px 18px !important;
+  }
+
+  main > section[data-size="full"] {
+    padding: 0 !important;
+  }
+
+  main h1 {
+    font-size: 28px !important;
+  }
+
+  main h2 {
+    font-size: 22px !important;
+  }
+
+  main h3 {
+    font-size: 18px !important;
+  }
+
+  main .aim-projects-grid,
+  main .aim-contact-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  main .aim-team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 16px !important;
+  }
+
+  header nav a {
+    font-size: 12px !important;
+  }
+
+}
+
+@media (max-width: 360px) {
+
+  main .aim-team-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+}
+
+/* =========================================
+   ACCESSIBILITY
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  main * {
+    animation: none !important;
+    transition: none !important;
+  }
+
+}
