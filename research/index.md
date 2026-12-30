@@ -1,12 +1,11 @@
-
 ---
 title: Research
 layout: default
 permalink: /research/
-description: Research areas, methodologies, and scholarly publications of the AI and Measurement Lab at Clemson University.
+description: "Research areas, methodologies, and scholarly publications of the AI and Measurement Lab at Clemson University."
 nav:
   order: 2
-  tooltip: Research areas and publications
+  tooltip: "Research areas and publications"
 ---
 
 <style>
