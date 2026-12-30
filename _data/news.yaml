@@ -1,68 +1,27 @@
 - year: 2026
-  text: >
-    Patrick O. Akinwumi and Meihua Qian present
-    two papers at [AERA 2026](https://www.aera.net/)
-    on LLM-generated mathematics tasks and
-    machine-learning-based assessment of critical
-    thinking and metacognition, receiving the
-    **SCEPUR Distinguished Paper Award** for the latter.
-    [Details](/2026/12/29/aim-lab-conference-research.html).
-  category: Achievements
-  
- - year: 2026
-  text: >
-    Patrick O. Akinwumi receives the
-    **Outstanding Reviewer Award** at the
-    [ACM SIGCHI](https://sigchi.org/)
-    Collective Intelligence Conference.
-  category: Achievements
-
-- year: 2026
-  text: >
-    AIM Lab researchers and collaborators contribute
-    to IEEE WCCI, AERA, APA, EDULEARN, INTED,
-    the Innovations in Artificial Intelligence Conference,
-    and the University of Bradford PGR Conference.
-    [Conference details](/2026/12/29/aim-lab-conference-research.html).
   category: Conferences
+  text: "Patrick O. Akinwumi and Meihua Qian present two papers at [AERA 2026](https://www.aera.net/) on LLM-generated mathematics tasks and machine-learning-based assessment of critical thinking and metacognition, receiving the **SCEPUR Distinguished Paper Award** for the latter."
 
 - year: 2026
-  text: >
-    Patrick O. Akinwumi serves as **Session Chair**
-    at the IEEE World Congress on Computational
-    Intelligence (WCCI) in Maastricht, Netherlands.
-  category: Academic Service
-
-- year: 2026
-  text: >
-    Patrick O. Akinwumi receives five
-    **Clemson University Graduate Student Travel Grants**
-    supporting scholarly conference dissemination.
-  category: Achievements
-
-- year: 2026
-  text: >
-    Research contributions accepted at the IEEE
-    International Conference on Quantum Artificial
-    Intelligence, IEEE BSN in Porto, Portugal,
-    and the AI in Health Summit in Abuja, Nigeria.
-    [Details](/2026/12/29/aim-lab-conference-research.html).
   category: Conferences
+  text: "AIM Lab researchers contribute two papers at [IEEE WCCI](https://www.ieee.org/) in Maastricht, Netherlands, on neuro-symbolic reinforcement learning and adaptive neural interfaces. Patrick O. Akinwumi also serves as Session Chair."
+
+- year: 2026
+  category: Achievements
+  text: "Patrick O. Akinwumi receives the **Outstanding Reviewer Award** at the [ACM SIGCHI](https://sigchi.org/) Collective Intelligence Conference and five Clemson University Graduate Student Travel Grants."
+
+- year: 2026
+  category: Conferences
+  text: "AIM Lab researchers and collaborators contribute to APA, EDULEARN, INTED, the Innovations in Artificial Intelligence Conference, and the University of Bradford PGR Conference. [Conference details](/2026/12/29/aim-lab-conference-research.html)."
+
+- year: 2026
+  category: Conferences
+  text: "Research contributions accepted at IEEE Quantum AI, IEEE BSN in Portugal, and the AI in Health Summit in Nigeria. [Details](/2026/12/29/aim-lab-conference-research.html)."
 
 - year: 2025
-  text: >
-    Patrick O. Akinwumi receives the
-    **Outstanding Poster Award** at the
-    [American Psychological Association (APA)](https://www.apa.org/)
-    for research on machine learning for early
-    detection of chronic kidney disease.
   category: Achievements
+  text: "Patrick O. Akinwumi receives the **Outstanding Poster Award** at [APA 2025](https://www.apa.org/) for research with Meihua Qian on machine learning for early detection of chronic kidney disease."
 
 - year: 2025
-  text: >
-    Two research contributions on AI-enabled healthcare
-    dashboards and foundation models for clinical
-    decision-making accepted at the Innovations in
-    Artificial Intelligence Conference in Arkansas.
-    [Details](/2026/12/29/aim-lab-conference-research.html).
   category: Conferences
+  text: "Two research contributions on AI-enabled healthcare dashboards and foundation models for clinical decision-making accepted at the Innovations in Artificial Intelligence Conference."
