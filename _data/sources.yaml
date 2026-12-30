@@ -243,3 +243,24 @@
     - expert evaluation
     - creative performance
     - judgment
+- id: doi:10.1016/j.inhs.2026.100148
+  title: Physiology-aware machine learning for diabetes risk prediction and robustness assessment
+  authors:
+    - Patrick O. Akinwumi
+    - Meihua Qian
+    - Oyinkansola A. Babatope
+    - Taiwo A. Olorunsogbon
+    - Richard O. Ogunleye
+    - John T. Akinwumi
+  publisher: Intelligent Hospital
+  date: 2026-12-26
+  link: https://doi.org/10.1016/j.inhs.2026.100148
+  type: paper
+  tags:
+    - machine learning
+    - healthcare AI
+    - diabetes prediction
+    - physiology-informed modeling
+    - model robustness
+    - probability calibration
+    - clinical decision support
